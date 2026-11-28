@@ -1,0 +1,2317 @@
+[
+  {
+    "id": "single_01",
+    "path": "single_01.pdf",
+    "family": "single",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "single_02",
+    "path": "single_02.pdf",
+    "family": "single",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 13,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 13,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 13,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 13,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "single_03",
+    "path": "single_03.pdf",
+    "family": "single",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "- Built services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "- Built services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "- Built services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "single_04",
+    "path": "single_04.pdf",
+    "family": "single",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022",
+        "Additional protected detail 1.",
+        "Additional protected detail 2.",
+        "Additional protected detail 3.",
+        "Additional protected detail 4.",
+        "Additional protected detail 5.",
+        "Additional protected detail 6.",
+        "Additional protected detail 7.",
+        "Additional protected detail 8.",
+        "Additional protected detail 9.",
+        "Additional protected detail 10."
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 1.",
+          "x": 36,
+          "baseline": 430,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 2.",
+          "x": 36,
+          "baseline": 450,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 3.",
+          "x": 36,
+          "baseline": 470,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 4.",
+          "x": 36,
+          "baseline": 490,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 5.",
+          "x": 36,
+          "baseline": 510,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 6.",
+          "x": 36,
+          "baseline": 530,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 7.",
+          "x": 36,
+          "baseline": 550,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 8.",
+          "x": 36,
+          "baseline": 570,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 9.",
+          "x": 36,
+          "baseline": 590,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Additional protected detail 10.",
+          "x": 36,
+          "baseline": 610,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022",
+      "Additional protected detail 1.",
+      "Additional protected detail 2.",
+      "Additional protected detail 3.",
+      "Additional protected detail 4.",
+      "Additional protected detail 5.",
+      "Additional protected detail 6.",
+      "Additional protected detail 7.",
+      "Additional protected detail 8.",
+      "Additional protected detail 9.",
+      "Additional protected detail 10."
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "two_column_01",
+    "path": "two_column_01.pdf",
+    "family": "two_column",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Builds reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Engineer | Example Labs",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Builds reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 326,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Engineer | Example Labs",
+          "x": 326,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Maintained release tools.",
+          "x": 326,
+          "baseline": 164,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 326,
+          "baseline": 212,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science",
+          "x": 326,
+          "baseline": 236,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Engineer | Example Labs",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "two_column_02",
+    "path": "two_column_02.pdf",
+    "family": "two_column",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Builds reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Engineer | Example Labs",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Builds reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 306,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Engineer | Example Labs",
+          "x": 306,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Maintained release tools.",
+          "x": 306,
+          "baseline": 164,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 306,
+          "baseline": 212,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science",
+          "x": 306,
+          "baseline": 236,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Engineer | Example Labs",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "two_column_03",
+    "path": "two_column_03.pdf",
+    "family": "two_column",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru | github.example.test/alex",
+        "Professional Summary",
+        "Builds reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Engineer | Example Labs",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru | github.example.test/alex",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Builds reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 326,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Engineer | Example Labs",
+          "x": 326,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Maintained release tools.",
+          "x": 326,
+          "baseline": 164,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 326,
+          "baseline": 212,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science",
+          "x": 326,
+          "baseline": 236,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru | github.example.test/alex",
+      "Experience",
+      "Engineer | Example Labs",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "sidebar_01",
+    "path": "sidebar_01.pdf",
+    "family": "sidebar",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Builds reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Engineer | Example Labs",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Builds reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 346,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Engineer | Example Labs",
+          "x": 346,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Maintained release tools.",
+          "x": 346,
+          "baseline": 164,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 346,
+          "baseline": 212,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science",
+          "x": 346,
+          "baseline": 236,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Engineer | Example Labs",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "sidebar_02",
+    "path": "sidebar_02.pdf",
+    "family": "sidebar",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Builds reliable services.",
+        "Experience",
+        "Engineer | Example Labs",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science",
+        "Technical Skills",
+        "Python, SQL"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Builds reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 200,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Engineer | Example Labs",
+          "x": 36,
+          "baseline": 224,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Maintained release tools.",
+          "x": 36,
+          "baseline": 248,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 300,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science",
+          "x": 36,
+          "baseline": 324,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 380,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 380,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Engineer | Example Labs",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "table_01",
+    "path": "table_01.docx",
+    "family": "table",
+    "source_format": "docx",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Example Labs",
+        "2022-2025",
+        "Software Engineer",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "tables": [
+        [
+          "Example Labs",
+          "2022-2025"
+        ],
+        [
+          "Software Engineer",
+          "Maintained release tools."
+        ]
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ],
+      "margins": [
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "Experience",
+      "Example Labs",
+      "2022-2025",
+      "Software Engineer",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "table_02",
+    "path": "table_02.docx",
+    "family": "table",
+    "source_format": "docx",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Example Labs",
+        "2022-2025",
+        "Software Engineer",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "tables": [
+        [
+          "Example Labs",
+          "2022-2025"
+        ],
+        [
+          "Software Engineer",
+          "Maintained release tools."
+        ]
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ],
+      "margins": [
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "Experience",
+      "Example Labs",
+      "2022-2025",
+      "Software Engineer",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "table_03",
+    "path": "table_03.docx",
+    "family": "table",
+    "source_format": "docx",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Example Labs | 2022-2025",
+        "Software Engineer",
+        "Maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "tables": [
+        [
+          "Example Labs | 2022-2025"
+        ],
+        [
+          "Software Engineer",
+          "Maintained release tools."
+        ]
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ],
+      "margins": [
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "Experience",
+      "Example Labs | 2022-2025",
+      "Software Engineer",
+      "Maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "unsupported"
+  },
+  {
+    "id": "multi_pdf_01",
+    "path": "multi_pdf_01.pdf",
+    "family": "multi_pdf",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022",
+        "Experience",
+        "Earlier role | Example Systems | 2020-2022",
+        "Maintained documented operational procedures."
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 48,
+          "size": 12,
+          "bold": true,
+          "page": 1
+        },
+        {
+          "text": "Earlier role | Example Systems | 2020-2022",
+          "x": 36,
+          "baseline": 72,
+          "size": 11,
+          "bold": false,
+          "page": 1
+        },
+        {
+          "text": "Maintained documented operational procedures.",
+          "x": 36,
+          "baseline": 96,
+          "size": 11,
+          "bold": false,
+          "page": 1
+        }
+      ],
+      "pages": 2,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022",
+      "Experience",
+      "Earlier role | Example Systems | 2020-2022",
+      "Maintained documented operational procedures."
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "multi_pdf_02",
+    "path": "multi_pdf_02.pdf",
+    "family": "multi_pdf",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022",
+        "Experience",
+        "Earlier role | Example Systems | 2020-2022",
+        "Maintained documented operational procedures.",
+        "Supported a second internal product."
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 48,
+          "size": 12,
+          "bold": true,
+          "page": 1
+        },
+        {
+          "text": "Earlier role | Example Systems | 2020-2022",
+          "x": 36,
+          "baseline": 72,
+          "size": 11,
+          "bold": false,
+          "page": 1
+        },
+        {
+          "text": "Maintained documented operational procedures.",
+          "x": 36,
+          "baseline": 96,
+          "size": 11,
+          "bold": false,
+          "page": 1
+        },
+        {
+          "text": "Supported a second internal product.",
+          "x": 36,
+          "baseline": 120,
+          "size": 11,
+          "bold": false,
+          "page": 1
+        }
+      ],
+      "pages": 2,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022",
+      "Experience",
+      "Earlier role | Example Systems | 2020-2022",
+      "Maintained documented operational procedures.",
+      "Supported a second internal product."
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "multi_docx_01",
+    "path": "multi_docx_01.docx",
+    "family": "multi_docx",
+    "source_format": "docx",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Engineer | Example Labs | 2022-2025",
+        "Maintained release tools.",
+        "Experience",
+        "Earlier role | Example Systems | 2020-2022",
+        "Maintained documented operational procedures.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "tables": [],
+      "pages": 2,
+      "page_size": [
+        595,
+        842
+      ],
+      "margins": [
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "Experience",
+      "Engineer | Example Labs | 2022-2025",
+      "Maintained release tools.",
+      "Experience",
+      "Earlier role | Example Systems | 2020-2022",
+      "Maintained documented operational procedures.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "multi_docx_02",
+    "path": "multi_docx_02.docx",
+    "family": "multi_docx",
+    "source_format": "docx",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Engineer | Example Labs | 2022-2025",
+        "Maintained release tools.",
+        "Experience",
+        "Earlier role | Example Systems | 2020-2022",
+        "Maintained documented operational procedures.",
+        "Supported a second internal product.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "tables": [],
+      "pages": 2,
+      "page_size": [
+        595,
+        842
+      ],
+      "margins": [
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "Experience",
+      "Engineer | Example Labs | 2022-2025",
+      "Maintained release tools.",
+      "Experience",
+      "Earlier role | Example Systems | 2020-2022",
+      "Maintained documented operational procedures.",
+      "Supported a second internal product.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "candidate"
+  },
+  {
+    "id": "scan_01",
+    "path": "scan_01.pdf",
+    "family": "scan",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "unsupported"
+  },
+  {
+    "id": "scan_02",
+    "path": "scan_02.pdf",
+    "family": "scan",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "unsupported"
+  },
+  {
+    "id": "graphic_01",
+    "path": "graphic_01.pdf",
+    "family": "graphic",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "unsupported"
+  },
+  {
+    "id": "graphic_02",
+    "path": "graphic_02.pdf",
+    "family": "graphic",
+    "source_format": "pdf",
+    "expected": {
+      "expected_text": [
+        "Alex Morgan",
+        "alex@example.test | Bengaluru",
+        "Professional Summary",
+        "Software engineer building reliable services.",
+        "Technical Skills",
+        "Python, SQL",
+        "Experience",
+        "Software Engineer | Example Labs | 2022-2025",
+        "Built internal services and maintained release tools.",
+        "Education",
+        "BSc Computer Science | Example University | 2022"
+      ],
+      "landmarks": [
+        {
+          "text": "Alex Morgan",
+          "x": 36,
+          "baseline": 48,
+          "size": 18,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "alex@example.test | Bengaluru",
+          "x": 36,
+          "baseline": 76,
+          "size": 10,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Professional Summary",
+          "x": 36,
+          "baseline": 116,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software engineer building reliable services.",
+          "x": 36,
+          "baseline": 140,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Technical Skills",
+          "x": 36,
+          "baseline": 188,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Python, SQL",
+          "x": 36,
+          "baseline": 212,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Experience",
+          "x": 36,
+          "baseline": 260,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "Software Engineer | Example Labs | 2022-2025",
+          "x": 36,
+          "baseline": 284,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Built internal services and maintained release tools.",
+          "x": 36,
+          "baseline": 308,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        },
+        {
+          "text": "Education",
+          "x": 36,
+          "baseline": 364,
+          "size": 12,
+          "bold": true,
+          "page": 0
+        },
+        {
+          "text": "BSc Computer Science | Example University | 2022",
+          "x": 36,
+          "baseline": 388,
+          "size": 11,
+          "bold": false,
+          "page": 0
+        }
+      ],
+      "pages": 1,
+      "page_size": [
+        595,
+        842
+      ]
+    },
+    "protected_text": [
+      "Alex Morgan",
+      "alex@example.test | Bengaluru",
+      "Experience",
+      "Software Engineer | Example Labs | 2022-2025",
+      "Built internal services and maintained release tools.",
+      "Education",
+      "BSc Computer Science | Example University | 2022"
+    ],
+    "hypothesis": "unsupported"
+  }
+]

@@ -1,0 +1,2458 @@
+[
+  {
+    "id": "single_01",
+    "family": "single",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_01.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "23c37ceebe8e27f30de871f30fe00764170faeff1d88718f41c653e0799a90e3",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.742582,
+              "changed_channel_fraction": 0.017699,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "23c37ceebe8e27f30de871f30fe00764170faeff1d88718f41c653e0799a90e3",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "23c37ceebe8e27f30de871f30fe00764170faeff1d88718f41c653e0799a90e3",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "23c37ceebe8e27f30de871f30fe00764170faeff1d88718f41c653e0799a90e3",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.327925,
+              "changed_channel_fraction": 0.015507,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "23c37ceebe8e27f30de871f30fe00764170faeff1d88718f41c653e0799a90e3",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "7b02e226bfe50f3a9cd6899b4e94978fad701eea4e1ecda0df0744a85425ad5a",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "7b02e226bfe50f3a9cd6899b4e94978fad701eea4e1ecda0df0744a85425ad5a",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "7b02e226bfe50f3a9cd6899b4e94978fad701eea4e1ecda0df0744a85425ad5a",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "7b02e226bfe50f3a9cd6899b4e94978fad701eea4e1ecda0df0744a85425ad5a",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "7b02e226bfe50f3a9cd6899b4e94978fad701eea4e1ecda0df0744a85425ad5a",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 12.547,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "single_02",
+    "family": "single",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_02.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "8e8d6e5572a076d2f515c00a20949de66ec4cd7e6e8ba60c727bbf126e116f60",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.937287,
+              "changed_channel_fraction": 0.018544,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "8e8d6e5572a076d2f515c00a20949de66ec4cd7e6e8ba60c727bbf126e116f60",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "8e8d6e5572a076d2f515c00a20949de66ec4cd7e6e8ba60c727bbf126e116f60",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "8e8d6e5572a076d2f515c00a20949de66ec4cd7e6e8ba60c727bbf126e116f60",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.388884,
+              "changed_channel_fraction": 0.015807,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "8e8d6e5572a076d2f515c00a20949de66ec4cd7e6e8ba60c727bbf126e116f60",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "c210a542964f006027cfc994842697b2f32af103f083a5e982fabb429b906a75",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "c210a542964f006027cfc994842697b2f32af103f083a5e982fabb429b906a75",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "c210a542964f006027cfc994842697b2f32af103f083a5e982fabb429b906a75",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "c210a542964f006027cfc994842697b2f32af103f083a5e982fabb429b906a75",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "c210a542964f006027cfc994842697b2f32af103f083a5e982fabb429b906a75",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 33.75,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "single_03",
+    "family": "single",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_03.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "3c43e20c1755b9eae8d4bc6e9a37093770e24596ea41d5f315ebb82dc835210f",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.696173,
+              "changed_channel_fraction": 0.01734,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "3c43e20c1755b9eae8d4bc6e9a37093770e24596ea41d5f315ebb82dc835210f",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "3c43e20c1755b9eae8d4bc6e9a37093770e24596ea41d5f315ebb82dc835210f",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "3c43e20c1755b9eae8d4bc6e9a37093770e24596ea41d5f315ebb82dc835210f",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.291265,
+              "changed_channel_fraction": 0.015205,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "3c43e20c1755b9eae8d4bc6e9a37093770e24596ea41d5f315ebb82dc835210f",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "51934382c3276ad9d945355ecdb9cc1b7603888056bbcd057d8f164c3f8754e2",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "51934382c3276ad9d945355ecdb9cc1b7603888056bbcd057d8f164c3f8754e2",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "51934382c3276ad9d945355ecdb9cc1b7603888056bbcd057d8f164c3f8754e2",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "51934382c3276ad9d945355ecdb9cc1b7603888056bbcd057d8f164c3f8754e2",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "51934382c3276ad9d945355ecdb9cc1b7603888056bbcd057d8f164c3f8754e2",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 10.656,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "single_04",
+    "family": "single",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_04.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "e9a9aac6138dd4a31cdaeefd214adddd863f1832f17ec507266da689ab2ae8a2",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 4.486364,
+              "changed_channel_fraction": 0.030439,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "e9a9aac6138dd4a31cdaeefd214adddd863f1832f17ec507266da689ab2ae8a2",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "e9a9aac6138dd4a31cdaeefd214adddd863f1832f17ec507266da689ab2ae8a2",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "e9a9aac6138dd4a31cdaeefd214adddd863f1832f17ec507266da689ab2ae8a2",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 3,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 3.743067,
+              "changed_channel_fraction": 0.026601,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "e9a9aac6138dd4a31cdaeefd214adddd863f1832f17ec507266da689ab2ae8a2",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "06ed5400fb808658d94e4beb1b3ccf45d1fffe17c4cf8c05f5e7d13f710c3f7a",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "06ed5400fb808658d94e4beb1b3ccf45d1fffe17c4cf8c05f5e7d13f710c3f7a",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "06ed5400fb808658d94e4beb1b3ccf45d1fffe17c4cf8c05f5e7d13f710c3f7a",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "06ed5400fb808658d94e4beb1b3ccf45d1fffe17c4cf8c05f5e7d13f710c3f7a",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "06ed5400fb808658d94e4beb1b3ccf45d1fffe17c4cf8c05f5e7d13f710c3f7a",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 33.453,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "two_column_01",
+    "family": "two_column",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\two_column_01.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "ebc672cc1a55d973fdbb90228dd82d35312b481375e1c25372466a34c92fe1f2",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.039716,
+              "changed_channel_fraction": 0.012866,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "ebc672cc1a55d973fdbb90228dd82d35312b481375e1c25372466a34c92fe1f2",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "ebc672cc1a55d973fdbb90228dd82d35312b481375e1c25372466a34c92fe1f2",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "ebc672cc1a55d973fdbb90228dd82d35312b481375e1c25372466a34c92fe1f2",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.756468,
+              "changed_channel_fraction": 0.011441,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "ebc672cc1a55d973fdbb90228dd82d35312b481375e1c25372466a34c92fe1f2",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "cd9c11e21c78e4db52879b27e7e5d703524ae60964b61786ad6a68d88793f4c0",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "cd9c11e21c78e4db52879b27e7e5d703524ae60964b61786ad6a68d88793f4c0",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "cd9c11e21c78e4db52879b27e7e5d703524ae60964b61786ad6a68d88793f4c0",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "cd9c11e21c78e4db52879b27e7e5d703524ae60964b61786ad6a68d88793f4c0",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "cd9c11e21c78e4db52879b27e7e5d703524ae60964b61786ad6a68d88793f4c0",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 11.922,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "two_column_02",
+    "family": "two_column",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\two_column_02.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "1cf1cf7874064609835f7e354dd3aacf916b36ee93853e4420f903abaf246079",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.038164,
+              "changed_channel_fraction": 0.012857,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "1cf1cf7874064609835f7e354dd3aacf916b36ee93853e4420f903abaf246079",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "1cf1cf7874064609835f7e354dd3aacf916b36ee93853e4420f903abaf246079",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "1cf1cf7874064609835f7e354dd3aacf916b36ee93853e4420f903abaf246079",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.769108,
+              "changed_channel_fraction": 0.011511,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "1cf1cf7874064609835f7e354dd3aacf916b36ee93853e4420f903abaf246079",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "64dd8db2b9a939fcc5b08d0729ebf5caf11c7577c14c8170933a2cb362eb6e6c",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "64dd8db2b9a939fcc5b08d0729ebf5caf11c7577c14c8170933a2cb362eb6e6c",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "64dd8db2b9a939fcc5b08d0729ebf5caf11c7577c14c8170933a2cb362eb6e6c",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "64dd8db2b9a939fcc5b08d0729ebf5caf11c7577c14c8170933a2cb362eb6e6c",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "64dd8db2b9a939fcc5b08d0729ebf5caf11c7577c14c8170933a2cb362eb6e6c",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 11.781,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "two_column_03",
+    "family": "two_column",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\two_column_03.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "2b8008fa4a6f93860c4e94cb85f90a4af773f1136f24c704c65e8a108ce19859",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.19464,
+              "changed_channel_fraction": 0.014003,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "2b8008fa4a6f93860c4e94cb85f90a4af773f1136f24c704c65e8a108ce19859",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "2b8008fa4a6f93860c4e94cb85f90a4af773f1136f24c704c65e8a108ce19859",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "2b8008fa4a6f93860c4e94cb85f90a4af773f1136f24c704c65e8a108ce19859",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.890862,
+              "changed_channel_fraction": 0.012455,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "2b8008fa4a6f93860c4e94cb85f90a4af773f1136f24c704c65e8a108ce19859",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "5571171619380e84dbf745eb60eaea3635ac3e9a24e08394ea3847d93f2ff7b1",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "5571171619380e84dbf745eb60eaea3635ac3e9a24e08394ea3847d93f2ff7b1",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "5571171619380e84dbf745eb60eaea3635ac3e9a24e08394ea3847d93f2ff7b1",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "5571171619380e84dbf745eb60eaea3635ac3e9a24e08394ea3847d93f2ff7b1",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "5571171619380e84dbf745eb60eaea3635ac3e9a24e08394ea3847d93f2ff7b1",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 33.797,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "sidebar_01",
+    "family": "sidebar",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\sidebar_01.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "c4eb305edf0ccffa883ad37c61e3077d64f36455d15548c0e87aaa82cdf9c067",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.038971,
+              "changed_channel_fraction": 0.012864,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "c4eb305edf0ccffa883ad37c61e3077d64f36455d15548c0e87aaa82cdf9c067",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "c4eb305edf0ccffa883ad37c61e3077d64f36455d15548c0e87aaa82cdf9c067",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "c4eb305edf0ccffa883ad37c61e3077d64f36455d15548c0e87aaa82cdf9c067",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.761593,
+              "changed_channel_fraction": 0.011449,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "c4eb305edf0ccffa883ad37c61e3077d64f36455d15548c0e87aaa82cdf9c067",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "5b463711e0b88c1a1959015b9e945b807cef8742b12a0383674d9653862ae402",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "5b463711e0b88c1a1959015b9e945b807cef8742b12a0383674d9653862ae402",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "5b463711e0b88c1a1959015b9e945b807cef8742b12a0383674d9653862ae402",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "5b463711e0b88c1a1959015b9e945b807cef8742b12a0383674d9653862ae402",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "5b463711e0b88c1a1959015b9e945b807cef8742b12a0383674d9653862ae402",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 33.015,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "sidebar_02",
+    "family": "sidebar",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\sidebar_02.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "8a90c31de5857874d893719102e064ee14d9703bd15ed074d08ca3f5699e29ec",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.051944,
+              "changed_channel_fraction": 0.012912,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "8a90c31de5857874d893719102e064ee14d9703bd15ed074d08ca3f5699e29ec",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "8a90c31de5857874d893719102e064ee14d9703bd15ed074d08ca3f5699e29ec",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "8a90c31de5857874d893719102e064ee14d9703bd15ed074d08ca3f5699e29ec",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.754401,
+              "changed_channel_fraction": 0.011429,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "8a90c31de5857874d893719102e064ee14d9703bd15ed074d08ca3f5699e29ec",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "ce96530b314971062017b0aa910657fb84dfbd815009c1bf4f42c1d581bd0109",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "ce96530b314971062017b0aa910657fb84dfbd815009c1bf4f42c1d581bd0109",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "ce96530b314971062017b0aa910657fb84dfbd815009c1bf4f42c1d581bd0109",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "ce96530b314971062017b0aa910657fb84dfbd815009c1bf4f42c1d581bd0109",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "ce96530b314971062017b0aa910657fb84dfbd815009c1bf4f42c1d581bd0109",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 11.063,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "table_01",
+    "family": "table",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\table_01.docx",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "d841e5334384ad298370a8a5584a619571fa58839d5b303f916ba81bb8f704e2",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": false,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.3732757568359375,
+          "max_font_size_delta_pt": 0.04500007629394531,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.758052,
+              "changed_channel_fraction": 0.013134,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 6.103515625e-05,
+              "height_error_pt": 0.84002685546875,
+              "source_drawings": 25,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "layout_loss_confirmed",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "d841e5334384ad298370a8a5584a619571fa58839d5b303f916ba81bb8f704e2",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "d841e5334384ad298370a8a5584a619571fa58839d5b303f916ba81bb8f704e2",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "d841e5334384ad298370a8a5584a619571fa58839d5b303f916ba81bb8f704e2",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.0,
+          "max_font_size_delta_pt": 0.0,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 0.0,
+              "changed_channel_fraction": 0.0,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0,
+              "height_error_pt": 0.0,
+              "source_drawings": 25,
+              "output_drawings": 25
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "2d088435856849c0893984280e0ff59b5076205c5d1fed5824d0d83bd086d7f0",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "2d088435856849c0893984280e0ff59b5076205c5d1fed5824d0d83bd086d7f0",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "2d088435856849c0893984280e0ff59b5076205c5d1fed5824d0d83bd086d7f0",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "2d088435856849c0893984280e0ff59b5076205c5d1fed5824d0d83bd086d7f0",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "unsupported",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "source_renderer": {
+      "build": "16.0.20625",
+      "version": "16.0",
+      "renderer": "Microsoft Word",
+      "pages": 1
+    },
+    "working_protected_exact": true,
+    "seconds": 39.906,
+    "historical_validation_errors": [
+      "baseline_docx: DocumentError: EXPORT_TEXT_MISMATCH",
+      "modified_docx: DocumentError: EXPORT_TEXT_MISMATCH"
+    ],
+    "visual_review": "layout_loss_confirmed"
+  },
+  {
+    "id": "table_02",
+    "family": "table",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\table_02.docx",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 1,
+        "working_hash": "dee19fe6f9f367ba2f938d27f7d871212e4b95f472fe7167b9fe7f87c9872561",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.3732757568359375,
+          "max_font_size_delta_pt": 0.04500007629394531,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.320324,
+              "changed_channel_fraction": 0.01008,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 6.103515625e-05,
+              "height_error_pt": 0.84002685546875,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "dee19fe6f9f367ba2f938d27f7d871212e4b95f472fe7167b9fe7f87c9872561",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "dee19fe6f9f367ba2f938d27f7d871212e4b95f472fe7167b9fe7f87c9872561",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 1,
+          "working_hash": "dee19fe6f9f367ba2f938d27f7d871212e4b95f472fe7167b9fe7f87c9872561",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.0,
+          "max_font_size_delta_pt": 0.0,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 0.0,
+              "changed_channel_fraction": 0.0,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0,
+              "height_error_pt": 0.0,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 1,
+        "revision": 3,
+        "working_hash": "a6c9c9fe33522e081638f9193157bebe693a1871a93f1311827bb40249f5c512",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "a6c9c9fe33522e081638f9193157bebe693a1871a93f1311827bb40249f5c512",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "a6c9c9fe33522e081638f9193157bebe693a1871a93f1311827bb40249f5c512",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 1
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 1,
+          "revision": 3,
+          "working_hash": "a6c9c9fe33522e081638f9193157bebe693a1871a93f1311827bb40249f5c512",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "source_renderer": {
+      "build": "16.0.20625",
+      "version": "16.0",
+      "renderer": "Microsoft Word",
+      "pages": 1
+    },
+    "working_protected_exact": true,
+    "seconds": 38.422,
+    "historical_validation_errors": [
+      "baseline_docx: DocumentError: EXPORT_TEXT_MISMATCH",
+      "modified_docx: DocumentError: EXPORT_TEXT_MISMATCH"
+    ],
+    "visual_review": "pass"
+  },
+  {
+    "id": "table_03",
+    "family": "table",
+    "extraction": "unsupported",
+    "reasons": [
+      "UNSUPPORTED_TABLE"
+    ],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\table_03.docx",
+    "exports": {},
+    "final_support": "unsupported",
+    "errors": [],
+    "extraction_text_exact": false,
+    "protected_text_exact": false,
+    "seconds": 0.047,
+    "visual_review": "not_exported"
+  },
+  {
+    "id": "multi_pdf_01",
+    "family": "multi_pdf",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\multi_pdf_01.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 1,
+        "working_hash": "425b2f92b43996ad73b726e27aa813ea3720f279a257d329df440b442cebae55",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.742582,
+              "changed_channel_fraction": 0.017699,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 0.876301,
+              "changed_channel_fraction": 0.005684,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "425b2f92b43996ad73b726e27aa813ea3720f279a257d329df440b442cebae55",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "425b2f92b43996ad73b726e27aa813ea3720f279a257d329df440b442cebae55",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "425b2f92b43996ad73b726e27aa813ea3720f279a257d329df440b442cebae55",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.327925,
+              "changed_channel_fraction": 0.015507,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 0.761176,
+              "changed_channel_fraction": 0.005098,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "425b2f92b43996ad73b726e27aa813ea3720f279a257d329df440b442cebae55",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 3,
+        "working_hash": "54119785a526fc3d3150ce3083744fc2c58860bc47f1f2c5c12839ff52082cc6",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "54119785a526fc3d3150ce3083744fc2c58860bc47f1f2c5c12839ff52082cc6",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "54119785a526fc3d3150ce3083744fc2c58860bc47f1f2c5c12839ff52082cc6",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "54119785a526fc3d3150ce3083744fc2c58860bc47f1f2c5c12839ff52082cc6",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "54119785a526fc3d3150ce3083744fc2c58860bc47f1f2c5c12839ff52082cc6",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 10.562,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "multi_pdf_02",
+    "family": "multi_pdf",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\multi_pdf_02.pdf",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 1,
+        "working_hash": "e002ae3ef7dc936d3e07016f2d9c8eb969454556a54b517dd0eba02b3bf99730",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.534921646118164,
+          "max_font_size_delta_pt": 0.005000114440917969,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.742582,
+              "changed_channel_fraction": 0.017699,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 1.163565,
+              "changed_channel_fraction": 0.007612,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0400390625,
+              "height_error_pt": 0.08001708984375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "e002ae3ef7dc936d3e07016f2d9c8eb969454556a54b517dd0eba02b3bf99730",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "e002ae3ef7dc936d3e07016f2d9c8eb969454556a54b517dd0eba02b3bf99730",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "e002ae3ef7dc936d3e07016f2d9c8eb969454556a54b517dd0eba02b3bf99730",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.929962158203125,
+          "max_font_size_delta_pt": 0.039999961853027344,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 2.327925,
+              "changed_channel_fraction": 0.015507,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 1.007426,
+              "changed_channel_fraction": 0.006803,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.03997802734375,
+              "height_error_pt": 0.03997802734375,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "e002ae3ef7dc936d3e07016f2d9c8eb969454556a54b517dd0eba02b3bf99730",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 3,
+        "working_hash": "cc50cd9ce8cb255f287b0fc5ac2558dc0b568e48df95e6fbebc043ad5f572beb",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "cc50cd9ce8cb255f287b0fc5ac2558dc0b568e48df95e6fbebc043ad5f572beb",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "cc50cd9ce8cb255f287b0fc5ac2558dc0b568e48df95e6fbebc043ad5f572beb",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "cc50cd9ce8cb255f287b0fc5ac2558dc0b568e48df95e6fbebc043ad5f572beb",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "cc50cd9ce8cb255f287b0fc5ac2558dc0b568e48df95e6fbebc043ad5f572beb",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "working_protected_exact": true,
+    "seconds": 10.516,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "multi_docx_01",
+    "family": "multi_docx",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\multi_docx_01.docx",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 1,
+        "working_hash": "55329fa99a6264cbcdfa52e4cd0761b4ccea4faf9b53eeb04c87b700561e3759",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.3732757568359375,
+          "max_font_size_delta_pt": 0.04500007629394531,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.05642,
+              "changed_channel_fraction": 0.007724,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 6.103515625e-05,
+              "height_error_pt": 0.84002685546875,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 0.678263,
+              "changed_channel_fraction": 0.005995,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 6.103515625e-05,
+              "height_error_pt": 0.84002685546875,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "55329fa99a6264cbcdfa52e4cd0761b4ccea4faf9b53eeb04c87b700561e3759",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "55329fa99a6264cbcdfa52e4cd0761b4ccea4faf9b53eeb04c87b700561e3759",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "55329fa99a6264cbcdfa52e4cd0761b4ccea4faf9b53eeb04c87b700561e3759",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.0,
+          "max_font_size_delta_pt": 0.0,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 0.0,
+              "changed_channel_fraction": 0.0,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0,
+              "height_error_pt": 0.0,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 0.0,
+              "changed_channel_fraction": 0.0,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0,
+              "height_error_pt": 0.0,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "55329fa99a6264cbcdfa52e4cd0761b4ccea4faf9b53eeb04c87b700561e3759",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 3,
+        "working_hash": "dbd69acc47585823a656bdfbcecdc9eaadb3f616e0d7bca3e397f22bc73ecf12",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "dbd69acc47585823a656bdfbcecdc9eaadb3f616e0d7bca3e397f22bc73ecf12",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "dbd69acc47585823a656bdfbcecdc9eaadb3f616e0d7bca3e397f22bc73ecf12",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "dbd69acc47585823a656bdfbcecdc9eaadb3f616e0d7bca3e397f22bc73ecf12",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "dbd69acc47585823a656bdfbcecdc9eaadb3f616e0d7bca3e397f22bc73ecf12",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "source_renderer": {
+      "build": "16.0.20625",
+      "version": "16.0",
+      "renderer": "Microsoft Word",
+      "pages": 2
+    },
+    "working_protected_exact": true,
+    "seconds": 14.875,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "multi_docx_02",
+    "family": "multi_docx",
+    "extraction": "supported",
+    "reasons": [],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\multi_docx_02.docx",
+    "exports": {
+      "baseline_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 1,
+        "working_hash": "6246e70211ff37611d015d3ad180dcc1e9b2a3daa4395c23fa4dc28d402f811a",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\baseline.pdf",
+        "clipping_findings": [],
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 1.3732757568359375,
+          "max_font_size_delta_pt": 0.04500007629394531,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 1.05642,
+              "changed_channel_fraction": 0.007724,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 6.103515625e-05,
+              "height_error_pt": 0.84002685546875,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 0.92042,
+              "changed_channel_fraction": 0.007696,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 6.103515625e-05,
+              "height_error_pt": 0.84002685546875,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "6246e70211ff37611d015d3ad180dcc1e9b2a3daa4395c23fa4dc28d402f811a",
+          "network_requests_allowed": 0
+        }
+      },
+      "baseline_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\baseline.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "6246e70211ff37611d015d3ad180dcc1e9b2a3daa4395c23fa4dc28d402f811a",
+        "revision": 1,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "6246e70211ff37611d015d3ad180dcc1e9b2a3daa4395c23fa4dc28d402f811a",
+          "network_requests_allowed": 0
+        },
+        "fidelity": {
+          "passed": true,
+          "page_count_equal": true,
+          "logical_text_equal": true,
+          "max_landmark_displacement_pt": 0.0,
+          "max_font_size_delta_pt": 0.0,
+          "missing_span_matches": [],
+          "geometry_tolerance_pt": 4,
+          "pages": [
+            {
+              "page": 1,
+              "mean_absolute_channel_difference": 0.0,
+              "changed_channel_fraction": 0.0,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0,
+              "height_error_pt": 0.0,
+              "source_drawings": 0,
+              "output_drawings": 0
+            },
+            {
+              "page": 2,
+              "mean_absolute_channel_difference": 0.0,
+              "changed_channel_fraction": 0.0,
+              "comparison_canvas": "144 DPI; top-left aligned; white padding for page rounding",
+              "width_error_pt": 0.0,
+              "height_error_pt": 0.0,
+              "source_drawings": 0,
+              "output_drawings": 0
+            }
+          ],
+          "visual_review": "pass",
+          "raster_threshold": "uncalibrated; statistics only"
+        },
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 1,
+          "working_hash": "6246e70211ff37611d015d3ad180dcc1e9b2a3daa4395c23fa4dc28d402f811a",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_pdf": {
+        "text_valid": true,
+        "page_count": 2,
+        "revision": 3,
+        "working_hash": "9115a98339312d99d1310768886e37440d15b243744e6c7a4ce9b33c4f5cbea3",
+        "network_requests_allowed": 0,
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\modified.pdf",
+        "clipping_findings": [],
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "9115a98339312d99d1310768886e37440d15b243744e6c7a4ce9b33c4f5cbea3",
+          "network_requests_allowed": 0
+        }
+      },
+      "modified_docx": {
+        "path": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\modified.docx",
+        "text_valid": true,
+        "editable": true,
+        "working_hash": "9115a98339312d99d1310768886e37440d15b243744e6c7a4ce9b33c4f5cbea3",
+        "revision": 3,
+        "visual_fidelity": "requires_real_renderer",
+        "renderer": {
+          "build": "16.0.20625",
+          "version": "16.0",
+          "renderer": "Microsoft Word",
+          "pages": 2
+        },
+        "render_validation": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "9115a98339312d99d1310768886e37440d15b243744e6c7a4ce9b33c4f5cbea3",
+          "network_requests_allowed": 0
+        },
+        "protected_content_verified": true,
+        "reinspection": {
+          "text_valid": true,
+          "page_count": 2,
+          "revision": 3,
+          "working_hash": "9115a98339312d99d1310768886e37440d15b243744e6c7a4ce9b33c4f5cbea3",
+          "network_requests_allowed": 0
+        }
+      }
+    },
+    "final_support": "supported_fixture_only",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "source_renderer": {
+      "build": "16.0.20625",
+      "version": "16.0",
+      "renderer": "Microsoft Word",
+      "pages": 2
+    },
+    "working_protected_exact": true,
+    "seconds": 38.625,
+    "historical_validation_errors": [],
+    "visual_review": "pass"
+  },
+  {
+    "id": "scan_01",
+    "family": "scan",
+    "extraction": "unsupported",
+    "reasons": [
+      "OCR_REQUIRED"
+    ],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\scan_01.pdf",
+    "exports": {},
+    "final_support": "unsupported",
+    "errors": [],
+    "extraction_text_exact": false,
+    "protected_text_exact": false,
+    "seconds": 0.016,
+    "visual_review": "not_exported"
+  },
+  {
+    "id": "scan_02",
+    "family": "scan",
+    "extraction": "unsupported",
+    "reasons": [
+      "OCR_REQUIRED"
+    ],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\scan_02.pdf",
+    "exports": {},
+    "final_support": "unsupported",
+    "errors": [],
+    "extraction_text_exact": false,
+    "protected_text_exact": false,
+    "seconds": 0.031,
+    "visual_review": "not_exported"
+  },
+  {
+    "id": "graphic_01",
+    "family": "graphic",
+    "extraction": "unsupported",
+    "reasons": [
+      "UNSUPPORTED_GRAPHICS"
+    ],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\graphic_01.pdf",
+    "exports": {},
+    "final_support": "unsupported",
+    "errors": [],
+    "extraction_text_exact": true,
+    "protected_text_exact": true,
+    "seconds": 0.031,
+    "visual_review": "not_exported"
+  },
+  {
+    "id": "graphic_02",
+    "family": "graphic",
+    "extraction": "unsupported",
+    "reasons": [
+      "AMBIGUOUS_READING_ORDER",
+      "UNSUPPORTED_GRAPHICS"
+    ],
+    "source": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\graphic_02.pdf",
+    "exports": {},
+    "final_support": "unsupported",
+    "errors": [],
+    "extraction_text_exact": false,
+    "protected_text_exact": false,
+    "seconds": 0.015,
+    "visual_review": "not_exported"
+  }
+]

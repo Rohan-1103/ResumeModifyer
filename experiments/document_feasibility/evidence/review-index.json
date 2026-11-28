@@ -1,0 +1,1017 @@
+[
+  {
+    "fixture": "single_01",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_01.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\source-1.png": "a5d47e473bb9e0b185d5e61d0faec39025d8a2e44a3aceeea58ea4e32090438d"
+    }
+  },
+  {
+    "fixture": "single_01",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\baseline-1.png": "cd12ff5199c71316c0f3f95e1a6f51f5bcbf5aef3e8993c3690ece48861df741"
+    }
+  },
+  {
+    "fixture": "single_01",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\baseline-word-1.png": "b57e2d24683aa923040bf620282fcd5296e4480746b2115467a138a0a7a1a961"
+    }
+  },
+  {
+    "fixture": "single_01",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\modified-1.png": "6fc123258f25ff984873dd405a600369d5fcd7d44bb1ef84e35662ec1581956c"
+    }
+  },
+  {
+    "fixture": "single_01",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_01\\review\\modified-word-1.png": "85c99c751437a556f17dfd2874981d5ba0b65b3e2f4069f2097a210f205d5e75"
+    }
+  },
+  {
+    "fixture": "single_02",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_02.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\source-1.png": "2bd600fd4ea5be97a03019b2c7c6a54d436a2dec4ba79198c8b4c7a49fd22fd2"
+    }
+  },
+  {
+    "fixture": "single_02",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\baseline-1.png": "d998337df2d00079b31f5d89f6cf47c268d621f3a305e7f7649a7cd67974fedb"
+    }
+  },
+  {
+    "fixture": "single_02",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\baseline-word-1.png": "7a46b2c02ad1a1e4f3e0b37b742cf04913724f5bff46847d2ed8fb4738855eba"
+    }
+  },
+  {
+    "fixture": "single_02",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\modified-1.png": "0175d904f445697ed2d998399bce29f84aebce1002e1775fc4a4267ff9727c35"
+    }
+  },
+  {
+    "fixture": "single_02",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_02\\review\\modified-word-1.png": "fdb97e38c51da8f6118873b8626e0e86535a9b92325949be85462cb505a86788"
+    }
+  },
+  {
+    "fixture": "single_03",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_03.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\source-1.png": "5715206b9565172baa45e3a6f7a1a3c0b5f3a2e23b4228a13d9b9f4f5b757e16"
+    }
+  },
+  {
+    "fixture": "single_03",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\baseline-1.png": "6cd4f63bd265c34d08112a9dbec523b1a3c8838627115234755c55bf2da9bc6d"
+    }
+  },
+  {
+    "fixture": "single_03",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\baseline-word-1.png": "87981ed7c28e4ca674646d0ee6808714f45c0d7c77087d182170bfe55ca83e36"
+    }
+  },
+  {
+    "fixture": "single_03",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\modified-1.png": "232622d9b4f387e2282dc475ecc8f86bed334639752fc8ec7be24e184754b7d1"
+    }
+  },
+  {
+    "fixture": "single_03",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_03\\review\\modified-word-1.png": "47ac06fa1f96343ea9cc6f4940abc247d033637c0a41b28941ec05dde9474783"
+    }
+  },
+  {
+    "fixture": "single_04",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\single_04.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\source-1.png": "fe52a671e521c19fa7468c0d5ddfe8143726cdd4cc00aef18206ec6605bcc216"
+    }
+  },
+  {
+    "fixture": "single_04",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\baseline-1.png": "831331c592d604a10c81ca4632d55ebea385e63f66d3c1b46e131038cf802257"
+    }
+  },
+  {
+    "fixture": "single_04",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\baseline-word-1.png": "435e4af7c75c86525d49d060d44773affdd48b78db0454de4652545500b7dc44"
+    }
+  },
+  {
+    "fixture": "single_04",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\modified-1.png": "1e5922002135ce96d1fcdf9eef2a90d358a557f8719f696e13ccc8bdcc5d544a"
+    }
+  },
+  {
+    "fixture": "single_04",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\single_04\\review\\modified-word-1.png": "a2d7148c0941163ae5e49ef2bbe5e11c5bbc19722ae4e3598945eb2db0f87b05"
+    }
+  },
+  {
+    "fixture": "two_column_01",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\two_column_01.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\source-1.png": "938fd46987580e9ea4fb6e9cbc5766237aee8d28e35694913aa87c26bf5be6b2"
+    }
+  },
+  {
+    "fixture": "two_column_01",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\baseline-1.png": "357dee5db834579c853df2f7f623a3b85c09ec460544c1c9790c6fa14df1519f"
+    }
+  },
+  {
+    "fixture": "two_column_01",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\baseline-word-1.png": "17a018403a0fd873b79395a82c4feb5c90ebfa26232a3d4a99662af20f7b1f18"
+    }
+  },
+  {
+    "fixture": "two_column_01",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\modified-1.png": "bbb7d910262d5b24a099d5ee8381df29eda256ac23a3c1734aab601e4d9d806e"
+    }
+  },
+  {
+    "fixture": "two_column_01",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_01\\review\\modified-word-1.png": "b37c520641f4d82da239ba2bcffb553ac621ad758f218c8c11b658d835cee9b3"
+    }
+  },
+  {
+    "fixture": "two_column_02",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\two_column_02.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\source-1.png": "38ddfc12f87b68d816e2dfdd4e11eba04d9e668708fbb46b7c7013fe61f5c4d7"
+    }
+  },
+  {
+    "fixture": "two_column_02",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\baseline-1.png": "ea24c91e3a38b1d85e089401c1164922c45377c46d3f3d2a64868b3b77b6f82b"
+    }
+  },
+  {
+    "fixture": "two_column_02",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\baseline-word-1.png": "cfa5832dd228ff0bf7a3bd05004ff899364620aa9b3419234159c1f682438f55"
+    }
+  },
+  {
+    "fixture": "two_column_02",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\modified-1.png": "79f5d631901bccf55cac8c8fe790a58e47302c09671ff77d01509d6f18f671a1"
+    }
+  },
+  {
+    "fixture": "two_column_02",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_02\\review\\modified-word-1.png": "9f3902d093c240c0c0747887cfbc0c3ebc0019f3d8747bfa443afcac6ed73db2"
+    }
+  },
+  {
+    "fixture": "two_column_03",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\two_column_03.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\source-1.png": "724ecce282086b4a94370c6dedcf58e2fbbb0f0058c5d75f4e65237a318e0215"
+    }
+  },
+  {
+    "fixture": "two_column_03",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\baseline-1.png": "01a5b7ff181688b6152f7e26ed814f3471764190e557bf889a35787d91fabdc9"
+    }
+  },
+  {
+    "fixture": "two_column_03",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\baseline-word-1.png": "e138c789422c0ec79c815168484a9c4a0d1204d18a5aef821497c6ebf177b30d"
+    }
+  },
+  {
+    "fixture": "two_column_03",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\modified-1.png": "e9826d62acf7c090d35360174ed11e79cfcd43970ca763aabe2e2a2a50bcc2e8"
+    }
+  },
+  {
+    "fixture": "two_column_03",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\two_column_03\\review\\modified-word-1.png": "d5bc3dc09ea462d2f9d00a19f8201d02862a6e420b21e6c14030a715de8dea0a"
+    }
+  },
+  {
+    "fixture": "sidebar_01",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\sidebar_01.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\source-1.png": "ee9e30d4da4a06175a83bbf1dddcadccd6e9d0b65719c8b7c26d0a1b35cba5d5"
+    }
+  },
+  {
+    "fixture": "sidebar_01",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\baseline-1.png": "d7b67e7bc5fc13853d003752088c99432a31103c3faf3fbeebabb5cc78f96f74"
+    }
+  },
+  {
+    "fixture": "sidebar_01",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\baseline-word-1.png": "021339ab4c3a2b1613eb973b838d13f5d81a42397ca6026a9cf8a5d6a3cc1dd7"
+    }
+  },
+  {
+    "fixture": "sidebar_01",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\modified-1.png": "71c6024a888761fc9d1761a51c8b2646a9f26ada9636ef0f39c67f3b09b98af7"
+    }
+  },
+  {
+    "fixture": "sidebar_01",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_01\\review\\modified-word-1.png": "c21d20c3bdd1da0bbc363b7442c41a08c8a70a6196e280664453edc4d54e851f"
+    }
+  },
+  {
+    "fixture": "sidebar_02",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\sidebar_02.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\source-1.png": "ad2526072f8846e6b197341721bff90cd98e4a5a7eb03e25ff4dadbb6ea975c8"
+    }
+  },
+  {
+    "fixture": "sidebar_02",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\baseline-1.png": "a03e4fb105cfda21955eb340fe3f234f4ab02e33593202adb1d443de893ddf05"
+    }
+  },
+  {
+    "fixture": "sidebar_02",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\baseline-word-1.png": "8da6efbdcc9da9024d95db10e4e28f55da1a3fd6d8d6fce9b2da2341335f8b94"
+    }
+  },
+  {
+    "fixture": "sidebar_02",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\modified-1.png": "2ae96e796ad9729d8a497fb3341d657db6ddf6b884f5c621283202e1b4063cbe"
+    }
+  },
+  {
+    "fixture": "sidebar_02",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\sidebar_02\\review\\modified-word-1.png": "88a2a628f21cbc988fb29f968c0168cf0368d81b5fe562423d7674c6edab6cfe"
+    }
+  },
+  {
+    "fixture": "table_01",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\source-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\source-1.png": "851a60abe5f2e488a031ffa17ebd7977f3e1ce1e3eb0c816268d7a80d5ab286f"
+    }
+  },
+  {
+    "fixture": "table_01",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\baseline-1.png"
+    ],
+    "review": "layout_loss_confirmed",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\baseline-1.png": "29e016c4196d075d21e3a1c0f25f7675463940606f074f59e098cae6532b842b"
+    }
+  },
+  {
+    "fixture": "table_01",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\baseline-word-1.png": "851a60abe5f2e488a031ffa17ebd7977f3e1ce1e3eb0c816268d7a80d5ab286f"
+    }
+  },
+  {
+    "fixture": "table_01",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\modified-1.png"
+    ],
+    "review": "layout_loss_confirmed",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\modified-1.png": "f1769464d0d16c7c4355d7f276e1d1462b0cb043b79833e53e008d099fd815f0"
+    }
+  },
+  {
+    "fixture": "table_01",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_01\\review\\modified-word-1.png": "e887138e8a85d6f5c617c589ab92e07c2dd12fc051f08b3ddd11f62797954e11"
+    }
+  },
+  {
+    "fixture": "table_02",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\source-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\source-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\source-1.png": "14c8c2e47170d1a2cc36fe77e9e67800d454910a36585fe6aec8a9f556ac6aac"
+    }
+  },
+  {
+    "fixture": "table_02",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\baseline-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\baseline-1.png": "1c24ba223796a36c7dbfa03aae87518f4abcba8b76c2681bd0a44855dcd6ba6b"
+    }
+  },
+  {
+    "fixture": "table_02",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\baseline-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\baseline-word-1.png": "14c8c2e47170d1a2cc36fe77e9e67800d454910a36585fe6aec8a9f556ac6aac"
+    }
+  },
+  {
+    "fixture": "table_02",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\modified-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\modified-1.png": "ddd4b0ea6674872e4a9f9e442b8a845f3f6b02ba3f06a94566d9b98cec9e5b63"
+    }
+  },
+  {
+    "fixture": "table_02",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\modified-word-1.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\table_02\\review\\modified-word-1.png": "99a0ad92e5bb5b2e5387c995064da6a92f676cce6899b44037498e78f6b35533"
+    }
+  },
+  {
+    "fixture": "multi_pdf_01",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\multi_pdf_01.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\source-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\source-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\source-1.png": "a5d47e473bb9e0b185d5e61d0faec39025d8a2e44a3aceeea58ea4e32090438d",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\source-2.png": "1fb5e7dd9f2c7bc947a575322f275c15d593b84f812c8559bacd4a37e9547c25"
+    }
+  },
+  {
+    "fixture": "multi_pdf_01",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-1.png": "cd12ff5199c71316c0f3f95e1a6f51f5bcbf5aef3e8993c3690ece48861df741",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-2.png": "5a2472422f33ecaa0baf8c52801a7f1f5db61ad8b13f381958809865565b7883"
+    }
+  },
+  {
+    "fixture": "multi_pdf_01",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-word-1.png": "b57e2d24683aa923040bf620282fcd5296e4480746b2115467a138a0a7a1a961",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\baseline-word-2.png": "c806e10d97b10db743c1a5bbd184dd65d3a10afa55c2edfd4d9c4a30e8f3cc5d"
+    }
+  },
+  {
+    "fixture": "multi_pdf_01",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-1.png": "6fc123258f25ff984873dd405a600369d5fcd7d44bb1ef84e35662ec1581956c",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-2.png": "5a2472422f33ecaa0baf8c52801a7f1f5db61ad8b13f381958809865565b7883"
+    }
+  },
+  {
+    "fixture": "multi_pdf_01",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-word-1.png": "85c99c751437a556f17dfd2874981d5ba0b65b3e2f4069f2097a210f205d5e75",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_01\\review\\modified-word-2.png": "c806e10d97b10db743c1a5bbd184dd65d3a10afa55c2edfd4d9c4a30e8f3cc5d"
+    }
+  },
+  {
+    "fixture": "multi_pdf_02",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\fixtures\\multi_pdf_02.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\source-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\source-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\source-1.png": "a5d47e473bb9e0b185d5e61d0faec39025d8a2e44a3aceeea58ea4e32090438d",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\source-2.png": "5f5f2a29787641633072fff1ece830e9b9ee69bed8e836efd9884355fa4b068e"
+    }
+  },
+  {
+    "fixture": "multi_pdf_02",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-1.png": "cd12ff5199c71316c0f3f95e1a6f51f5bcbf5aef3e8993c3690ece48861df741",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-2.png": "08d5dda2b13f03b9e3b80574463141b0c62cfa9d103eb174c0256df469c8a8f9"
+    }
+  },
+  {
+    "fixture": "multi_pdf_02",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-word-1.png": "b57e2d24683aa923040bf620282fcd5296e4480746b2115467a138a0a7a1a961",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\baseline-word-2.png": "0e47f1ebb5bf47cfa0894155e9a11448c20115d32bebb54aa971ef6e4470c096"
+    }
+  },
+  {
+    "fixture": "multi_pdf_02",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-1.png": "6fc123258f25ff984873dd405a600369d5fcd7d44bb1ef84e35662ec1581956c",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-2.png": "08d5dda2b13f03b9e3b80574463141b0c62cfa9d103eb174c0256df469c8a8f9"
+    }
+  },
+  {
+    "fixture": "multi_pdf_02",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-word-1.png": "85c99c751437a556f17dfd2874981d5ba0b65b3e2f4069f2097a210f205d5e75",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_pdf_02\\review\\modified-word-2.png": "0e47f1ebb5bf47cfa0894155e9a11448c20115d32bebb54aa971ef6e4470c096"
+    }
+  },
+  {
+    "fixture": "multi_docx_01",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\source-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\source-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\source-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\source-1.png": "4d8765769b1f057ff3aed1805d8d979f4beeb410209fa3d3706733a6dccbc3e1",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\source-2.png": "f4c7c6f1d51585219ac211c10c65ceae5d1cb12112982c240d5001c8eba2907d"
+    }
+  },
+  {
+    "fixture": "multi_docx_01",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-1.png": "a27a870015618f6dec1b171936bd34395acaee0bc29846fc05c014939c699da2",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-2.png": "6041bc49257c24a28889d2286154bccf1cdded21d9aaa5bd188dc3d9fa65448a"
+    }
+  },
+  {
+    "fixture": "multi_docx_01",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-word-1.png": "4d8765769b1f057ff3aed1805d8d979f4beeb410209fa3d3706733a6dccbc3e1",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\baseline-word-2.png": "f4c7c6f1d51585219ac211c10c65ceae5d1cb12112982c240d5001c8eba2907d"
+    }
+  },
+  {
+    "fixture": "multi_docx_01",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-1.png": "b3ec997176349403a095dd244cc411120f8d92b0406c3be8e3922d483b192af9",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-2.png": "6041bc49257c24a28889d2286154bccf1cdded21d9aaa5bd188dc3d9fa65448a"
+    }
+  },
+  {
+    "fixture": "multi_docx_01",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-word-1.png": "e15e6cea8dd8c7a8b82fd397d1fb75e312fc16734e0397ed8c48fa6d09abf064",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_01\\review\\modified-word-2.png": "f4c7c6f1d51585219ac211c10c65ceae5d1cb12112982c240d5001c8eba2907d"
+    }
+  },
+  {
+    "fixture": "multi_docx_02",
+    "version": "source",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\source-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\source-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\source-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\source-1.png": "4d8765769b1f057ff3aed1805d8d979f4beeb410209fa3d3706733a6dccbc3e1",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\source-2.png": "43ddccb8c5499e5ae7343aa6431a8abc10f6232d7412b1debee5709c02c4d21c"
+    }
+  },
+  {
+    "fixture": "multi_docx_02",
+    "version": "baseline",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\baseline.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-1.png": "a27a870015618f6dec1b171936bd34395acaee0bc29846fc05c014939c699da2",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-2.png": "6943dddf9fabb6388c4155d990d23b6c08843c6c8a04ac746c948a7a641850d1"
+    }
+  },
+  {
+    "fixture": "multi_docx_02",
+    "version": "baseline-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\baseline-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-word-1.png": "4d8765769b1f057ff3aed1805d8d979f4beeb410209fa3d3706733a6dccbc3e1",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\baseline-word-2.png": "43ddccb8c5499e5ae7343aa6431a8abc10f6232d7412b1debee5709c02c4d21c"
+    }
+  },
+  {
+    "fixture": "multi_docx_02",
+    "version": "modified",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\modified.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-1.png": "b3ec997176349403a095dd244cc411120f8d92b0406c3be8e3922d483b192af9",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-2.png": "6943dddf9fabb6388c4155d990d23b6c08843c6c8a04ac746c948a7a641850d1"
+    }
+  },
+  {
+    "fixture": "multi_docx_02",
+    "version": "modified-word",
+    "source_pdf": "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\modified-word.pdf",
+    "pages": [
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-word-1.png",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-word-2.png"
+    ],
+    "review": "pass",
+    "reviewed_on": "2026-11-29",
+    "page_sha256": {
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-word-1.png": "e15e6cea8dd8c7a8b82fd397d1fb75e312fc16734e0397ed8c48fa6d09abf064",
+      "D:\\ResumeModifyer\\experiments\\document_feasibility\\artifacts\\corpus\\multi_docx_02\\review\\modified-word-2.png": "43ddccb8c5499e5ae7343aa6431a8abc10f6232d7412b1debee5709c02c4d21c"
+    }
+  }
+]

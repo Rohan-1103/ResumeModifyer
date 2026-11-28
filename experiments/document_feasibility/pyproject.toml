@@ -1,0 +1,15 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["unit: isolated behavior", "integration: real export tools", "security: hostile input and unauthorized edits", "fidelity: document comparisons"]
+addopts = "--strict-markers"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+ignore_missing_imports = true
+check_untyped_defs = true
+exclude = ["tests", "artifacts"]
+
+[tool.coverage.run]
+omit = ["*/tests/*"]
