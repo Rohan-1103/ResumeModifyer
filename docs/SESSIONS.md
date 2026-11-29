@@ -1,6 +1,6 @@
 # Anonymous sessions
 
-U03 adds backend creation, restoration and reset. The frontend workspace will integrate these APIs in its assigned unit; the current root page does not create sessions automatically. No files, AI providers, authentication accounts or scheduled cleanup are introduced here.
+U03 adds backend creation, restoration and reset. U04 now adds [private file uploads and reset cleanup](UPLOADS.md). The frontend workspace will integrate these APIs in its assigned unit; the current root page does not create sessions automatically. No AI providers, authentication accounts or scheduled cleanup are enabled.
 
 The server uses Python's cryptographic `secrets.token_urlsafe(32)` generator, stores only a SHA-256 hash of the opaque bearer and resolves ownership from that hash. A session UUID in JSON is an identifier, not a credential. Never place the cookie/token in localStorage, JSON bodies, URLs or application logs. See [Python secrets](https://docs.python.org/3/library/secrets.html) for the randomness API.
 
@@ -23,9 +23,9 @@ SESSION_COOKIE_NAME=resume_session
 SESSION_COOKIE_SECURE=false
 ```
 
-TTL values are positive bounded hours; inactivity cannot exceed the absolute limit. Successful requests update activity/idle expiry under a PostgreSQL row lock and cap expiry at creation time plus the absolute TTL. The server checks expiry even when a client retains its cookie. Expired records are inaccessible; periodic record/file cleanup is assigned to U31. Reset currently removes database records; no application file store exists yet.
+TTL values are positive bounded hours; inactivity cannot exceed the absolute limit. Successful requests update activity/idle expiry under a PostgreSQL row lock and cap expiry at creation time plus the absolute TTL. The server checks expiry even when a client retains its cookie. Expired records are inaccessible; periodic record/file cleanup is assigned to U31. U04 reset now queues private originals/exports for deletion after the database cascade; failed physical deletion stays queued for retry.
 
-Browser calls require `credentials: 'include'`. Mutating session/private requests additionally require the non-secret `X-Resume-Client: web` header. An Origin, when present, must exactly match a configured allowed origin; `Sec-Fetch-Site: cross-site` and duplicate Origin/client-marker headers are rejected. Credentialed CORS permits explicit origins and GET/POST/DELETE only. Browser preflight is handled before authentication. Non-browser clients can omit Origin but still require the marker on writes. This configuration supports same-site frontend/API hosting, including separate localhost ports; cross-site cookie hosting is outside this policy.
+Browser calls require `credentials: 'include'`. Mutating session/private requests additionally require the non-secret `X-Resume-Client: web` header. An Origin, when present, must exactly match a configured allowed origin; `Sec-Fetch-Site: cross-site` and duplicate Origin/client-marker headers are rejected. Credentialed CORS permits explicit origins and GET/POST/DELETE plus U04 replacement PUT. Browser preflight is handled before authentication. Non-browser clients can omit Origin but still require the marker on writes. This configuration supports same-site frontend/API hosting, including separate localhost ports; cross-site cookie hosting is outside this policy.
 
 Example in a browser on the configured frontend origin:
 
@@ -48,4 +48,4 @@ The application owns its lazy Database instance and disposes it during lifespan 
 
 For regression tests, use [disposable PostgreSQL setup](PERSISTENCE.md) and run `uv run --frozen pytest tests --cov=app --cov-config=pyproject.toml`. U03 policy tests run without a database; API/expiry/reset/concurrency tests use actual PostgreSQL. Optional native browser verification: start the frontend and API against a disposable migrated database, then run `.venv-u00/Scripts/python.exe scripts/smoke_u03.py` from repository root. It checks actual credentialed CORS, HttpOnly isolation, reload restoration and independent-context reset without recording raw tokens. The helper targets the verified Windows Chrome path.
 
-See the [U03 specification](../specs/units/U03-session-management/spec.md) and [measured report](../specs/units/U03-session-management/test-report.md) for acceptance, changed contracts and limitations. No U04 implementation is authorized automatically.
+See the [U03 specification](../specs/units/U03-session-management/spec.md) and [measured report](../specs/units/U03-session-management/test-report.md) for acceptance, changed contracts and limitations. No subsequent unit is authorized automatically.

@@ -8,7 +8,7 @@ from app.db.models import Base
 pytestmark = [pytest.mark.integration, pytest.mark.asyncio]
 
 
-async def test_migration_upgrade_downgrade_reapply_and_drift(pg_url, migrator):
+async def test_migration_upgrade_downgrade_reapply_and_drift(pg_url, migrator, database):
     migrate = migrator
     migrate(pg_url, "downgrade", "base")
     db = Database(Settings(_env_file=None, database_url=pg_url, app_env="test"))
@@ -33,6 +33,6 @@ async def test_migration_upgrade_downgrade_reapply_and_drift(pg_url, migrator):
         async with db.engine.connect() as conn:
             tables = await conn.run_sync(lambda sync: inspect(sync).get_table_names())
             assert set(tables) == set(Base.metadata.tables) | {"alembic_version"}
-            assert await conn.scalar(text("SELECT version_num FROM alembic_version")) == "0001"
+            assert await conn.scalar(text("SELECT version_num FROM alembic_version")) == "0002"
     finally:
         await db.close()

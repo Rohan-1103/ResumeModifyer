@@ -1,0 +1,12 @@
+{
+  "native_HTTP": "passed",
+  "fixtures": [
+    "single_01.pdf",
+    "table_01.docx"
+  ],
+  "PDF_upload_original_digest": true,
+  "failed_replacement_preserves_original": true,
+  "DOCX_replacement_original_digest": true,
+  "DOCX_warning": true,
+  "session_reset_invalidates_file_access": true
+}

@@ -149,6 +149,7 @@ class ResumeRepository(OwnedRepository[Resume]):
                 Resume.id == record_id,
                 Resume.session_id == session_id,
                 Resume.revision == expected_revision,
+                Resume.original_cdm.is_not(None),
                 Resume.is_active.is_(True),
             )
             .values(working_cdm=document, revision=Resume.revision + 1)

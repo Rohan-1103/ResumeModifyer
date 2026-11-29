@@ -1,6 +1,6 @@
 # PostgreSQL persistence development
 
-U02 is the internal database foundation. U03 now provides [anonymous session APIs](SESSIONS.md) using those repositories; uploads/approval APIs and AI remain unavailable. Read the [persistence contracts](../specs/units/U02-database-persistence/contracts.md) before using repositories.
+U02 is the internal database foundation. U03 now provides [anonymous session APIs](SESSIONS.md) using those repositories; U04 supplies private upload APIs while approval APIs and AI remain unavailable. Read the [persistence contracts](../specs/units/U02-database-persistence/contracts.md) before using repositories.
 
 Use PostgreSQL 17 and the locked Python environment. Configure server-only `DATABASE_URL` in the root `.env` (or environment); the frontend must never receive it. Native configuration accepts `postgresql://` and `postgresql+asyncpg://`; the ORM normalizes to asyncpg internally. Driver settings disable SQL echo, hide SQL parameters and bound connection establishment. The caller owns engine shutdown through `await database.close()`.
 

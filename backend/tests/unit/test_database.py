@@ -29,6 +29,7 @@ def test_all_foundation_entities_and_repository_contract():
         "generation_jobs",
         "export_files",
         "ai_usage",
+        "pending_file_deletions",
     }
     store: type[ResumeStore] = ResumeRepository
     assert store is ResumeRepository

@@ -51,15 +51,27 @@ class SessionOwnershipMiddleware(BaseHTTPMiddleware):
             token = read_token(request, self.settings)
             if token is None and not creation:
                 raise InvalidSession
-            async with self.database.transaction() as transaction:
-                service = SessionService(SessionRepository(transaction), self.settings, self.clock)
-                access = await service.create() if token is None else await service.restore(token)
-                request.state.session_context = SessionContext(
-                    access.record, transaction, access.new_token is not None
-                )
-                result = await call_next(request)
-                if result.status_code >= 400:
-                    await transaction.rollback()
+            committed = False
+            context: SessionContext | None = None
+            try:
+                async with self.database.transaction() as transaction:
+                    service = SessionService(
+                        SessionRepository(transaction), self.settings, self.clock
+                    )
+                    access = (
+                        await service.create() if token is None else await service.restore(token)
+                    )
+                    context = SessionContext(
+                        access.record, transaction, access.new_token is not None
+                    )
+                    request.state.session_context = context
+                    result = await call_next(request)
+                    if result.status_code >= 400:
+                        await transaction.rollback()
+                committed = result.status_code < 400
+            finally:
+                if context is not None:
+                    await context.finish(committed)
             # Commit must succeed before issuing any bearer cookie.
             if result.status_code < 400:
                 if path == "/api/v1/sessions/me" and request.method == "DELETE":

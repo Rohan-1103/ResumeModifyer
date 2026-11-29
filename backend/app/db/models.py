@@ -48,6 +48,14 @@ class Session(Record, Base):
     )
     expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
     status: Mapped[str] = mapped_column(String(16), server_default="active")
+    selected_jd_id: Mapped[UUID | None] = mapped_column(
+        ForeignKey(
+            "job_descriptions.id",
+            ondelete="SET NULL",
+            use_alter=True,
+            name="fk_sessions_selected_jd_id_job_descriptions",
+        )
+    )
     __table_args__ = (
         CheckConstraint("token_hash ~ '^[0-9a-f]{64}$'", name="token_hash"),
         CheckConstraint("status IN ('active', 'expired', 'deleted')", name="status"),
@@ -60,10 +68,11 @@ class Resume(Record, Base):
     session_id: Mapped[UUID] = mapped_column(ForeignKey("sessions.id", ondelete="CASCADE"))
     source_format: Mapped[str] = mapped_column(String(8))
     storage_key: Mapped[str] = mapped_column(Text)
-    original_cdm: Mapped[dict[str, Any]] = mapped_column(JSONB)
-    working_cdm: Mapped[dict[str, Any]] = mapped_column(JSONB)
+    original_cdm: Mapped[dict[str, Any] | None] = mapped_column(JSONB(none_as_null=True))
+    working_cdm: Mapped[dict[str, Any] | None] = mapped_column(JSONB(none_as_null=True))
     revision: Mapped[int] = mapped_column(Integer, server_default="1")
-    protected_hash: Mapped[str] = mapped_column(String(64))
+    protected_hash: Mapped[str | None] = mapped_column(String(64))
+    upload_metadata: Mapped[dict[str, Any]] = mapped_column(JSONB, server_default="{}")
     is_active: Mapped[bool] = mapped_column(Boolean, server_default=text("true"))
     __table_args__ = (
         UniqueConstraint("session_id", "id", name="uq_resumes_owner_id"),
@@ -79,6 +88,13 @@ class Resume(Record, Base):
         CheckConstraint("protected_hash ~ '^[0-9a-f]{64}$'", name="protected_hash"),
         CheckConstraint("jsonb_typeof(original_cdm) = 'object'", name="original_object"),
         CheckConstraint("jsonb_typeof(working_cdm) = 'object'", name="working_object"),
+        CheckConstraint(
+            "(original_cdm IS NULL AND working_cdm IS NULL "
+            "AND protected_hash IS NULL AND revision = 1) "
+            "OR (original_cdm IS NOT NULL AND working_cdm IS NOT NULL "
+            "AND protected_hash IS NOT NULL)",
+            name="parse_state",
+        ),
     )
 
 
@@ -220,3 +236,8 @@ class AIUsage(Record, Base):
     latency: Mapped[float | None]
     status: Mapped[str] = mapped_column(String(16))
     __table_args__ = (CheckConstraint("latency >= 0", name="latency"),)
+
+
+class PendingFileDeletion(Record, Base):
+    __tablename__ = "pending_file_deletions"
+    storage_key: Mapped[str] = mapped_column(Text, unique=True)

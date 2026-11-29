@@ -12,6 +12,7 @@ from fastapi.responses import JSONResponse, Response
 from starlette.exceptions import HTTPException
 from starlette.middleware.base import RequestResponseEndpoint
 
+from app.api.v1.resumes import router as resumes_router
 from app.api.v1.sessions import router as sessions_router
 from app.api.v1.system import router
 from app.core.config import Settings
@@ -19,9 +20,16 @@ from app.core.logging import LOGGER, configure_logging
 from app.core.responses import response
 from app.db.database import Database
 from app.sessions.middleware import SessionOwnershipMiddleware
+from app.uploads.errors import UploadError
+from app.uploads.storage import LocalStorage, StorageProvider
 
 
-def create_app(settings: Settings | None = None, *, database: Database | None = None) -> FastAPI:
+def create_app(
+    settings: Settings | None = None,
+    *,
+    database: Database | None = None,
+    storage: StorageProvider | None = None,
+) -> FastAPI:
     settings = settings or Settings()
     configure_logging(settings.log_level)
     owned_database = database is None
@@ -45,7 +53,14 @@ def create_app(settings: Settings | None = None, *, database: Database | None = 
     )
     app.state.settings = settings
     app.state.database = database
+    app.state.storage = storage or LocalStorage(
+        settings.temp_storage_path, settings.max_resume_file_size_mb * 1024 * 1024
+    )
     app.add_middleware(SessionOwnershipMiddleware, database=database, settings=settings)
+
+    @app.exception_handler(UploadError)
+    async def upload_error(request: Request, exc: UploadError) -> JSONResponse:
+        return response(request, status=exc.status, code=exc.code, message=exc.message)
 
     @app.exception_handler(HTTPException)
     async def http_error(request: Request, exc: HTTPException) -> JSONResponse:
@@ -101,10 +116,17 @@ def create_app(settings: Settings | None = None, *, database: Database | None = 
         CORSMiddleware,
         allow_origins=settings.cors_origins,
         allow_credentials=True,
-        allow_methods=["GET", "POST", "DELETE"],
-        allow_headers=["Content-Type", "X-Resume-Client"],
-        expose_headers=["X-Request-ID"],
+        allow_methods=["GET", "POST", "PUT", "DELETE"],
+        allow_headers=[
+            "Content-Type",
+            "X-Resume-Client",
+            "X-Resume-Filename",
+            "X-Expected-Resume-ID",
+            "X-Confirm-Replacement",
+        ],
+        expose_headers=["X-Request-ID", "Content-Disposition"],
     )
     app.include_router(router, prefix="/api/v1")
     app.include_router(sessions_router, prefix="/api/v1")
+    app.include_router(resumes_router, prefix="/api/v1")
     return app

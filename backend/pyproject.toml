@@ -11,6 +11,8 @@ dependencies = [
   "asyncpg>=0.30,<1",
   "sqlalchemy[asyncio]>=2.0,<2.1",
   "alembic>=1.15,<2",
+  "pymupdf>=1.26,<2",
+  "defusedxml>=0.7,<1",
 ]
 
 [dependency-groups]
@@ -33,6 +35,7 @@ markers = ["unit: isolated application tests", "integration: real adapter/HTTP b
 [tool.coverage.run]
 source = ["app"]
 branch = true
+concurrency = ["thread", "greenlet"]
 
 [tool.coverage.report]
 fail_under = 80
@@ -53,4 +56,8 @@ plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
 module = ["asyncpg", "asyncpg.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["pymupdf", "pymupdf.*", "defusedxml", "defusedxml.*"]
 ignore_missing_imports = true

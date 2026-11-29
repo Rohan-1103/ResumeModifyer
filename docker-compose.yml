@@ -38,11 +38,21 @@ services:
       SESSION_ABSOLUTE_TTL_HOURS: ${SESSION_ABSOLUTE_TTL_HOURS:-72}
       SESSION_COOKIE_NAME: ${SESSION_COOKIE_NAME:-resume_session}
       SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+      TEMP_STORAGE_PATH: /app/storage/temp
+      MAX_RESUME_FILE_SIZE_MB: ${MAX_RESUME_FILE_SIZE_MB:-10}
+      MAX_RESUME_PAGES: ${MAX_RESUME_PAGES:-10}
+      MAX_DOCX_EXPANDED_SIZE_MB: ${MAX_DOCX_EXPANDED_SIZE_MB:-50}
+      MAX_DOCX_ENTRIES: ${MAX_DOCX_ENTRIES:-1000}
+      MAX_DOCX_COMPRESSION_RATIO: ${MAX_DOCX_COMPRESSION_RATIO:-100}
+      DOCUMENT_INSPECTION_TIMEOUT_SECONDS: ${DOCUMENT_INSPECTION_TIMEOUT_SECONDS:-10}
+      RESUME_UPLOAD_TIMEOUT_SECONDS: ${RESUME_UPLOAD_TIMEOUT_SECONDS:-30}
       ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:3000}
       AI_FREE_ONLY: "true"
       AI_FALLBACK_ENABLED: "false"
     ports:
       - "127.0.0.1:8000:8000"
+    volumes:
+      - resume_files:/app/storage
     depends_on:
       postgres:
         condition: service_healthy
@@ -77,3 +87,4 @@ services:
 
 volumes:
   postgres_data:
+  resume_files:

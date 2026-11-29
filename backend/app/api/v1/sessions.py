@@ -8,6 +8,7 @@ from app.db.models import Resume, Workflow
 from app.db.repositories import SessionRepository
 from app.sessions.context import session_context
 from app.sessions.service import SessionService
+from app.uploads.cleanup import drain, enqueue_session_files
 
 router = APIRouter(prefix="/sessions", tags=["sessions"])
 
@@ -48,7 +49,9 @@ async def workspace_response(request: Request) -> JSONResponse:
                 "resume_id": str(resume.id) if resume else None,
                 "document_revision": resume.revision if resume else None,
                 "workflow_id": str(workflow.id) if workflow else None,
-                "jd_id": str(workflow.jd_id) if workflow else None,
+                "jd_id": str(workflow.jd_id)
+                if workflow
+                else (str(record.selected_jd_id) if record.selected_jd_id else None),
                 "mode": workflow.mode if workflow else None,
                 "state": workflow.state if workflow else None,
             },
@@ -63,5 +66,9 @@ router.add_api_route("/me", workspace_response, methods=["GET"])
 @router.delete("/me")
 async def reset_session(request: Request) -> JSONResponse:
     context = session_context(request)
+    await enqueue_session_files(context.transaction, context.record.id)
+    context.after_commit.append(
+        lambda: drain(request.app.state.database, request.app.state.storage)
+    )
     await SessionRepository(context.transaction).delete(context.record.id)
     return response(request, data={"reset": True})

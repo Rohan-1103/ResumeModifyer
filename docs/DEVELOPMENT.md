@@ -1,6 +1,6 @@
 # Local development and foundation checks
 
-U01 provides the application scaffold; U02 adds internal PostgreSQL persistence; U03 adds anonymous session APIs and ownership middleware. Uploads, scoring, AI providers, document editing and frontend workspace integration remain assigned to later units. The root page labels tailoring as unavailable. See [session API usage and cookie policy](SESSIONS.md) and retain the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md).
+U01 provides the application scaffold; U02 adds PostgreSQL persistence; U03 adds anonymous sessions; U04 adds private uploads and replacement. CDM parsing, scoring, AI providers, document editing and frontend workspace integration remain assigned to later units. See [upload contracts and limits](UPLOADS.md), [session usage](SESSIONS.md) and the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md).
 
 ## Prerequisites and configuration
 
@@ -26,7 +26,7 @@ Backend, from `backend/`:
 ```powershell
 uv sync --frozen
 uv run --frozen alembic upgrade head
-uv run --frozen uvicorn app.main:create_app --factory --host 127.0.0.1 --port 8000 --reload --no-access-log
+uv run --frozen uvicorn app.main:create_app --factory --host 127.0.0.1 --port 8000 --no-access-log
 ```
 
 Frontend, in a second terminal from `frontend/`:

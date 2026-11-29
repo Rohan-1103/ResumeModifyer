@@ -201,3 +201,25 @@ async def test_app_lifespan_disposes_only_owned_engine(settings):
     async with app.router.lifespan_context(app):
         pass
     borrowed.close.assert_not_awaited()
+
+
+@pytest.mark.asyncio
+async def test_failed_file_effect_does_not_expose_private_exception(monkeypatch):
+    import logging
+    from io import StringIO
+
+    from app.core.logging import LOGGER, JsonFormatter
+
+    stream = StringIO()
+    handler = logging.StreamHandler(stream)
+    handler.setFormatter(JsonFormatter())
+    monkeypatch.setattr(LOGGER, "handlers", [handler])
+
+    async def failed():
+        raise OSError("private-storage-path")
+
+    context = SessionContext(record(), AsyncMock(), False)
+    context.after_rollback.append(failed)
+    await context.finish(False)
+    assert "private-storage-path" not in stream.getvalue()
+    assert "storage_cleanup_pending" in stream.getvalue()
