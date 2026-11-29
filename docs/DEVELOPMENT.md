@@ -1,6 +1,6 @@
 # Local development and foundation checks
 
-U01 provides the application scaffold; U02 adds internal PostgreSQL models, migrations and repositories. Session APIs, uploads, scoring, AI providers and document editing remain assigned to later units. The root page labels tailoring as unavailable. Keep the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md) when implementing later units.
+U01 provides the application scaffold; U02 adds internal PostgreSQL persistence; U03 adds anonymous session APIs and ownership middleware. Uploads, scoring, AI providers, document editing and frontend workspace integration remain assigned to later units. The root page labels tailoring as unavailable. See [session API usage and cookie policy](SESSIONS.md) and retain the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md).
 
 ## Prerequisites and configuration
 

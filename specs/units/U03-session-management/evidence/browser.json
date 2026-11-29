@@ -1,0 +1,13 @@
+{
+  "chromium": "158.0.8127.38",
+  "creation": "201",
+  "reload_restores_same_session": true,
+  "explicit_POST_restores_same_session": true,
+  "HttpOnly": true,
+  "SameSite": "Lax",
+  "bearer_absent_from_document_cookie_and_JSON": true,
+  "independent_browser_contexts": true,
+  "reset_invalidates_and_preserves_other_session": true,
+  "credentialed_CORS_and_preflight": "passed",
+  "database": "disposable PostgreSQL 17.12"
+}

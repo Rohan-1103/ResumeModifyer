@@ -26,6 +26,10 @@ class Settings(BaseSettings):
     max_resume_file_size_mb: int = Field(default=10, gt=0, le=100)
     max_resume_pages: int = Field(default=10, gt=0, le=100)
     max_jd_characters: int = Field(default=30_000, gt=0, le=100_000)
+    session_inactivity_ttl_hours: int = Field(default=24, gt=0, le=720)
+    session_absolute_ttl_hours: int = Field(default=72, gt=0, le=8760)
+    session_cookie_name: str = Field(default="resume_session", pattern=r"^[A-Za-z0-9_-]{1,64}$")
+    session_cookie_secure: bool = False
     ai_free_only: Literal[True] = True
     ai_fallback_enabled: Literal[False] = False
     ai_provider: Literal["groq", "openrouter", "huggingface"] = "groq"
@@ -91,3 +95,15 @@ class Settings(BaseSettings):
     @property
     def cors_origins(self) -> list[str]:
         return self.allowed_origins.split(",")
+
+    @model_validator(mode="after")
+    def session_policy(self) -> Self:
+        if self.session_inactivity_ttl_hours > self.session_absolute_ttl_hours:
+            raise ValueError("Session inactivity TTL must not exceed absolute TTL")
+        if self.session_cookie_name.startswith(("__Host-", "__Secure-")) and not self.secure_cookie:
+            raise ValueError("Secure cookie prefixes require secure cookies")
+        return self
+
+    @property
+    def secure_cookie(self) -> bool:
+        return self.app_env == "production" or self.session_cookie_secure

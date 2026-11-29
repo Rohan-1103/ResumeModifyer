@@ -1,5 +1,7 @@
 """Application factory: use uvicorn app.main:create_app --factory --no-access-log."""
 
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 from time import perf_counter
 from uuid import uuid4
 
@@ -10,23 +12,40 @@ from fastapi.responses import JSONResponse, Response
 from starlette.exceptions import HTTPException
 from starlette.middleware.base import RequestResponseEndpoint
 
+from app.api.v1.sessions import router as sessions_router
 from app.api.v1.system import router
 from app.core.config import Settings
 from app.core.logging import LOGGER, configure_logging
 from app.core.responses import response
+from app.db.database import Database
+from app.sessions.middleware import SessionOwnershipMiddleware
 
 
-def create_app(settings: Settings | None = None) -> FastAPI:
+def create_app(settings: Settings | None = None, *, database: Database | None = None) -> FastAPI:
     settings = settings or Settings()
     configure_logging(settings.log_level)
+    owned_database = database is None
+    database = database or Database(settings)
+
+    @asynccontextmanager
+    async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
+        try:
+            yield
+        finally:
+            if owned_database:
+                await database.close()
+
     app = FastAPI(
         title=settings.app_name,
         version="0.1.0",
+        lifespan=lifespan,
         docs_url="/docs" if settings.app_env != "production" else None,
         redoc_url=None,
         openapi_url="/openapi.json" if settings.app_env != "production" else None,
     )
     app.state.settings = settings
+    app.state.database = database
+    app.add_middleware(SessionOwnershipMiddleware, database=database, settings=settings)
 
     @app.exception_handler(HTTPException)
     async def http_error(request: Request, exc: HTTPException) -> JSONResponse:
@@ -36,6 +55,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             403: ("ACCESS_DENIED", "Access denied."),
             404: ("RESOURCE_NOT_FOUND", "Resource not found."),
             405: ("METHOD_NOT_ALLOWED", "Method not allowed."),
+            410: ("SESSION_EXPIRED", "Session expired."),
         }
         code, message = errors.get(exc.status_code, ("REQUEST_FAILED", "Request failed."))
         return response(request, status=exc.status_code, code=code, message=message)
@@ -80,10 +100,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.cors_origins,
-        allow_credentials=False,
-        allow_methods=["GET"],
-        allow_headers=["Content-Type"],
+        allow_credentials=True,
+        allow_methods=["GET", "POST", "DELETE"],
+        allow_headers=["Content-Type", "X-Resume-Client"],
         expose_headers=["X-Request-ID"],
     )
     app.include_router(router, prefix="/api/v1")
+    app.include_router(sessions_router, prefix="/api/v1")
     return app

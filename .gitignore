@@ -23,3 +23,4 @@ frontend/next-env.d.ts
 storage/
 specs/units/U01-application-foundation/artifacts/
 specs/units/U02-database-persistence/artifacts/
+specs/units/U03-session-management/artifacts/

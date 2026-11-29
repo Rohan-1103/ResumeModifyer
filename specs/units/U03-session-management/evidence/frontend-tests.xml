@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="23" failures="0" errors="0" time="0.382104">
+    <testsuite name="tests/api.test.ts" timestamp="2026-11-29T18:34:45.328Z" hostname="Victus" tests="9" failures="0" errors="0" skipped="0" time="0.0293458">
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; accepts a healthy standard envelope without forwarding credentials" time="0.0143467">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; U01-T07 normalizes network failures without raw details" time="0.0025629">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; rejects malformed envelopes" time="0.0008776">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; rejects malformed envelopes" time="0.0014441">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; rejects malformed envelopes" time="0.0008895">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; normalizes non-JSON errors" time="0.0013012">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; does not expose raw messages in valid error envelopes" time="0.0029234">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; rejects HTTP errors even with a success body" time="0.001149">
+        </testcase>
+        <testcase classname="tests/api.test.ts" name="validated API client &gt; preserves cancellation" time="0.001488">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/env.test.ts" timestamp="2026-11-29T18:34:45.334Z" hostname="Victus" tests="8" failures="0" errors="0" skipped="0" time="0.0128859">
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; U01-T08 exports only explicitly public configuration" time="0.007271">
+        </testcase>
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; rejects invalid configuration safely: undefined" time="0.0017754">
+        </testcase>
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; rejects invalid configuration safely: " time="0.0005669">
+        </testcase>
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; rejects invalid configuration safely: not-a-url" time="0.0002931">
+        </testcase>
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; rejects invalid configuration safely: file:///private" time="0.0002299">
+        </testcase>
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; rejects invalid configuration safely: https://user:private@example.test" time="0.0002081">
+        </testcase>
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; rejects invalid configuration safely: https://example.test/?key=private" time="0.0002673">
+        </testcase>
+        <testcase classname="tests/env.test.ts" name="public environment boundary &gt; rejects invalid configuration safely: https://example.test/#private" time="0.0002831">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/page.test.tsx" timestamp="2026-11-29T18:34:45.337Z" hostname="Victus" tests="6" failures="0" errors="0" skipped="0" time="0.3398723">
+        <testcase classname="tests/page.test.tsx" name="foundation root &gt; U01-T06 renders the root and honestly identifies unavailable tailoring" time="0.1529848">
+        </testcase>
+        <testcase classname="tests/page.test.tsx" name="foundation root &gt; shows loading, prevents duplicate requests and reports success" time="0.0449872">
+        </testcase>
+        <testcase classname="tests/page.test.tsx" name="foundation root &gt; shows a safe retry state" time="0.0624694">
+        </testcase>
+        <testcase classname="tests/page.test.tsx" name="foundation root &gt; shows a safe retry state" time="0.0519065">
+        </testcase>
+        <testcase classname="tests/page.test.tsx" name="foundation root &gt; cancels outstanding checks on unmount" time="0.0150835">
+        </testcase>
+        <testcase classname="tests/page.test.tsx" name="foundation root &gt; keeps shadcn button composition and native behavior" time="0.0101032">
+        </testcase>
+    </testsuite>
+</testsuites>

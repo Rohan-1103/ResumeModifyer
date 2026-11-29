@@ -44,6 +44,10 @@ class SessionStore(Protocol):
 
     async def delete(self, session_id: UUID) -> None: ...
 
+    async def find_locked(self, token_hash: str) -> Session | None: ...
+
+    async def flush(self) -> None: ...
+
 
 class OwnedStore[T](Protocol):
     async def get(self, session_id: UUID, record_id: UUID) -> T: ...
@@ -65,6 +69,15 @@ class SessionRepository:
         if record is None:
             raise ResourceNotFound
         return record
+
+    async def find_locked(self, token_hash: str) -> Session | None:
+        result = await self.session.execute(
+            select(Session).where(Session.token_hash == token_hash).with_for_update()
+        )
+        return result.scalar_one_or_none()
+
+    async def flush(self) -> None:
+        await self.session.flush()
 
     async def delete(self, session_id: UUID) -> None:
         result = await self.session.execute(

@@ -1,0 +1,9 @@
+{
+  "database": "resume_modifier_u03_test",
+  "role": "u02_owner",
+  "rolsuper": false,
+  "rolcreatedb": false,
+  "rolcreaterole": false,
+  "server_version": "17.12",
+  "migration_revision": "0001"
+}
