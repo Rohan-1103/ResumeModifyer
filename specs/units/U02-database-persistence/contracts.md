@@ -1,0 +1,9 @@
+# U02 contracts
+
+- PostgreSQL only; asyncpg URL normalized internally without logging credentials. Engine echo disabled, parameters hidden. One AsyncSession per transaction/task; explicit unit-of-work context commits on success and rolls back on failure; repositories flush without committing.
+- Session IDs and token hashes are internal identifiers; U03 will supply cryptographic token hashing. Repositories require an owning session UUID and scope all owned resource queries. Missing/wrong owner yields ResourceNotFound, never raw records. Session lookup/deletion use explicit session repository methods for trusted lifecycle services.
+- Resume and workflow active flags have partial unique indexes per session. Composite foreign keys tie workflow ownership to resume ownership. JD ownership is validated by database triggers on workflow insertion/update and JD ownership changes; shared demos have null session_id and custom JDs require an owner.
+- Working-document replacement requires expected positive revision. A single UPDATE with owner/id/revision predicates increments revision and returns the new value. Zero updated rows raises RevisionConflict (including inaccessible targets); no existence disclosure. JSONB input is copied by the database. Original document identity, original CDM and protected hash are immutable via database trigger.
+- Database deletes cascade session-owned records; deleting a session never deletes shared demo JDs. Physical storage deletion is a later service responsibility.
+- Foundation JSONB fields are opaque objects/lists; later units own their versioned payload schemas. No API routes are added and no persistence model is serialized publicly.
+- Migration configuration loads private DATABASE_URL through existing Settings. No credentials in alembic.ini. CI/test database is disposable, explicitly named and separate from application databases. Integration tests fail clearly if TEST_DATABASE_URL is absent.

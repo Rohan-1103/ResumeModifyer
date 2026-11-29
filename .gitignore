@@ -22,3 +22,4 @@ frontend/next-env.d.ts
 !frontend/.env.example
 storage/
 specs/units/U01-application-foundation/artifacts/
+specs/units/U02-database-persistence/artifacts/

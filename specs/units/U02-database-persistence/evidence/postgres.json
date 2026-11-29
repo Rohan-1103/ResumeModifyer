@@ -1,0 +1,11 @@
+{
+  "database": "resume_modifier_owner_test",
+  "role": "u02_owner",
+  "rolsuper": false,
+  "rolcreatedb": false,
+  "rolcreaterole": false,
+  "server_version": "17.12",
+  "migration_revision": "0001",
+  "archive_sha256": "520c8c6f19abb3b31fa83ec5e486e2f769eedd7593d94e60a7cda8a5bfb4df91",
+  "archive_source": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip"
+}

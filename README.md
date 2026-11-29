@@ -2,13 +2,16 @@
 
 AI-powered resume tailoring and ATS analysis, developed sequentially from the supplied PRD.
 
-Current stage: **U01 application foundation implemented; native checks pass.** Docker/Compose runtime and hosted CI verification remain pending. U02 has not started.
+Current stage: **U02 database and persistence verified against PostgreSQL.** U01 Docker/Compose runtime and hosted CI verification remain pending. U03 has not started.
 
-The application now has a Next.js/TypeScript frontend, a FastAPI backend, validated configuration, safe health/readiness endpoints, frozen dependency locks and CI/Compose definitions. Resume upload and tailoring remain assigned to later units.
+The application has a Next.js/TypeScript frontend, a FastAPI backend, validated configuration, safe health/readiness endpoints, frozen dependency locks and CI/Compose definitions. U02 adds PostgreSQL models, Alembic migrations, scoped repositories and atomic working-document revisions. Session APIs, resume upload and tailoring remain assigned to later units.
 
 - [Run and verify the foundation](docs/DEVELOPMENT.md)
 - [U01 specification](specs/units/U01-application-foundation/spec.md)
 - [U01 verification report](specs/units/U01-application-foundation/test-report.md)
+- [Persistence development and PostgreSQL tests](docs/PERSISTENCE.md)
+- [U02 specification](specs/units/U02-database-persistence/spec.md)
+- [U02 verification report](specs/units/U02-database-persistence/test-report.md)
 
 The experiment evaluated 20 synthetic fixtures: 14 passed both export formats and visual review; 6 were excluded. All 80 tests passed. Python statement coverage is 84.94%, with 100% for the edit/protection guards. These results establish a limited feasibility boundary, not arbitrary-document support.
 
@@ -24,4 +27,4 @@ The experiment evaluated 20 synthetic fixtures: 14 passed both export formats an
 - [U00 acceptance gates](specs/units/U00-document-feasibility/acceptance.md)
 - [U00 status report](specs/units/U00-document-feasibility/test-report.md)
 
-U00 and U01 were authorized on 2026-11-29. Later units must not begin automatically. Scans, graphic-heavy pages, merged tables and bordered-table PDF reconstruction remain outside U00's demonstrated document support boundary. The U01 application does not invoke the experiment or claim these document features are available.
+U00, U01 and U02 were authorized on 2026-11-29. Later units must not begin automatically. Scans, graphic-heavy pages, merged tables and bordered-table PDF reconstruction remain outside U00's demonstrated document support boundary. The U01 application does not invoke the experiment or claim these document features are available.

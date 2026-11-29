@@ -9,15 +9,25 @@ dependencies = [
   "pydantic>=2.10,<3",
   "pydantic-settings>=2.7,<3",
   "asyncpg>=0.30,<1",
+  "sqlalchemy[asyncio]>=2.0,<2.1",
+  "alembic>=1.15,<2",
 ]
 
 [dependency-groups]
-dev = ["httpx>=0.28,<1", "pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.12,<1", "mypy>=1.15,<3"]
+dev = [
+    "httpx>=0.28,<1",
+    "pytest>=8,<10",
+    "pytest-cov>=6,<8",
+    "ruff>=0.12,<1",
+    "mypy>=1.15,<3",
+    "pytest-asyncio>=1,<2",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
 addopts = "--strict-markers"
+asyncio_default_fixture_loop_scope = "function"
 markers = ["unit: isolated application tests", "integration: real adapter/HTTP boundary", "security: security regression tests"]
 
 [tool.coverage.run]

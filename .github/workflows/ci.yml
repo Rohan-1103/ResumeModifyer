@@ -1,4 +1,4 @@
-name: U01 foundation checks
+name: Application and persistence checks
 on:
   push:
   pull_request:
@@ -8,6 +8,20 @@ permissions:
 jobs:
   backend:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: u02_test
+          POSTGRES_PASSWORD: synthetic-ci-only
+          POSTGRES_DB: resume_modifier_ci_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U u02_test -d resume_modifier_ci_test"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      TEST_DATABASE_URL: postgresql+asyncpg://u02_test:synthetic-ci-only@127.0.0.1:5432/resume_modifier_ci_test
     defaults:
       run:
         working-directory: backend
@@ -60,5 +74,6 @@ jobs:
           curl --fail http://localhost:8000/api/v1/health
           curl --fail http://localhost:8000/api/v1/ready
           curl --fail http://localhost:3000
+          docker compose --env-file .env.example exec -T backend .venv/bin/alembic check
       - if: always()
         run: docker compose --env-file .env.example down

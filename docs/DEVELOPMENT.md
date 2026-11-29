@@ -1,6 +1,6 @@
 # Local development and foundation checks
 
-U01 provides the application scaffold only. It does not implement persistence/schema, sessions, uploads, scoring, AI providers or document editing. The root page honestly labels tailoring as unavailable. Keep the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md) when implementing later units.
+U01 provides the application scaffold; U02 adds internal PostgreSQL models, migrations and repositories. Session APIs, uploads, scoring, AI providers and document editing remain assigned to later units. The root page labels tailoring as unavailable. Keep the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md) when implementing later units.
 
 ## Prerequisites and configuration
 
@@ -17,7 +17,7 @@ The root `.env` is server/Compose configuration. The frontend example contains o
 
 `DATABASE_URL` is required and must identify a PostgreSQL database. Configuration is validated before the server starts; missing/invalid settings fail without echoing their values. Positive resource limits and a readiness timeout of at most ten seconds are validated. Explicit browser origins are required; production origins use HTTPS. Free-only inference is fixed on and unapproved fallback off, but **no inference endpoint/provider is enabled in U01**. `AI_PROVIDER=groq` is configuration vocabulary only.
 
-No database schema is created in U01. The `postgres` service creates only its normal empty database. U02 will introduce persistence/migrations.
+U02 creates the database schema through Alembic. Native startup requires `uv run --frozen alembic upgrade head` from `backend/` after configuring `DATABASE_URL` and starting PostgreSQL. Compose runs a dedicated `migrate` service after PostgreSQL becomes healthy; backend startup waits for successful migration completion. Migrations never run implicitly when importing application modules or creating an engine. See [persistence development](PERSISTENCE.md) for rollback and disposable database tests.
 
 ## Native applications
 
@@ -25,6 +25,7 @@ Backend, from `backend/`:
 
 ```powershell
 uv sync --frozen
+uv run --frozen alembic upgrade head
 uv run --frozen uvicorn app.main:create_app --factory --host 127.0.0.1 --port 8000 --reload --no-access-log
 ```
 
@@ -84,7 +85,7 @@ uv run --frozen mypy app
 uv run --frozen pytest tests/ --cov=app --cov-report=term-missing --cov-report=xml
 ```
 
-Backend coverage measures application statements and branches, with an 80% combined minimum. Tests use synthetic configuration and mocked successful connectors plus a real refused loopback connection; no private database is queried. Starlette currently warns that its HTTPX TestClient path is deprecated; the existing locked HTTPX path passes the suite and can be migrated when that test-client interface is adopted.
+Backend coverage measures application statements and branches, with an 80% combined minimum. U01 tests use synthetic configuration and mocked connectors plus a real refused loopback connection. U02 additionally requires `TEST_DATABASE_URL` for a disposable real PostgreSQL database; see [test setup and data-reset boundaries](PERSISTENCE.md). No personal or production database is queried. Starlette currently warns that its HTTPX TestClient path is deprecated; the existing locked HTTPX path passes the suite and can be migrated when that test-client interface is adopted.
 
 Frontend, from `frontend/`:
 

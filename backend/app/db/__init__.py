@@ -1,0 +1,1 @@
+"""Internal PostgreSQL persistence boundary."""
