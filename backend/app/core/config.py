@@ -1,0 +1,93 @@
+"""Private configuration; never serialize this model into a public response."""
+
+from pathlib import Path
+from typing import Literal, Self
+from urllib.parse import urlsplit
+
+from pydantic import Field, PostgresDsn, SecretStr, field_validator, model_validator
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=Path(__file__).resolve().parents[3] / ".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+        hide_input_in_errors=True,
+    )
+
+    app_env: Literal["development", "test", "production"] = "development"
+    app_name: Literal["ResumeModifier"] = "ResumeModifier"
+    api_version: Literal["v1"] = "v1"
+    log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR"] = "INFO"
+    database_url: SecretStr
+    database_connect_timeout_seconds: float = Field(default=2, gt=0, le=10)
+    allowed_origins: str = "http://localhost:3000"
+    max_resume_file_size_mb: int = Field(default=10, gt=0, le=100)
+    max_resume_pages: int = Field(default=10, gt=0, le=100)
+    max_jd_characters: int = Field(default=30_000, gt=0, le=100_000)
+    ai_free_only: Literal[True] = True
+    ai_fallback_enabled: Literal[False] = False
+    ai_provider: Literal["groq", "openrouter", "huggingface"] = "groq"
+    ai_model: str = ""
+    groq_api_key: SecretStr = SecretStr("")
+    openrouter_api_key: SecretStr = SecretStr("")
+    huggingface_api_key: SecretStr = SecretStr("")
+
+    @field_validator("ai_free_only", "ai_fallback_enabled", mode="before")
+    @classmethod
+    def parse_policy_flags(cls, value: object) -> object:
+        if isinstance(value, str) and value.lower() in {"true", "false"}:
+            return value.lower() == "true"
+        return value
+
+    @field_validator("database_url")
+    @classmethod
+    def valid_database_url(cls, value: SecretStr) -> SecretStr:
+        try:
+            parsed = PostgresDsn(value.get_secret_value())
+            if parsed.scheme not in {"postgresql", "postgresql+asyncpg"}:
+                raise ValueError
+            if not parsed.path or parsed.path == "/":
+                raise ValueError
+        except ValueError:
+            raise ValueError("DATABASE_URL must identify a PostgreSQL database") from None
+        return value
+
+    @field_validator("allowed_origins")
+    @classmethod
+    def valid_origins(cls, value: str) -> str:
+        origins = []
+        for candidate in value.split(","):
+            candidate = candidate.strip().rstrip("/")
+            try:
+                parsed = urlsplit(candidate)
+                valid = (
+                    parsed.scheme in {"http", "https"}
+                    and parsed.hostname
+                    and "*" not in candidate
+                    and not parsed.username
+                    and not parsed.password
+                    and not parsed.query
+                    and not parsed.fragment
+                    and not parsed.path
+                    and (parsed.port is None or parsed.port > 0)
+                )
+            except ValueError:
+                valid = False
+            if not valid:
+                raise ValueError("ALLOWED_ORIGINS must contain explicit HTTP(S) origins")
+            origins.append(candidate)
+        return ",".join(dict.fromkeys(origins))
+
+    @model_validator(mode="after")
+    def production_origins(self) -> Self:
+        if self.app_env == "production" and any(
+            not origin.startswith("https://") for origin in self.cors_origins
+        ):
+            raise ValueError("Production ALLOWED_ORIGINS must use HTTPS")
+        return self
+
+    @property
+    def cors_origins(self) -> list[str]:
+        return self.allowed_origins.split(",")

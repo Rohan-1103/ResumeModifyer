@@ -1,0 +1,36 @@
+{
+  "health": {
+    "success": true,
+    "data": {
+      "status": "ok",
+      "service": "ResumeModifier"
+    },
+    "error": null,
+    "meta": {
+      "request_id": "9a9be3f5-eb53-4f87-a573-b53e12067cb7",
+      "document_revision": null
+    }
+  },
+  "readiness": {
+    "success": false,
+    "data": null,
+    "error": {
+      "code": "SERVICE_UNAVAILABLE",
+      "message": "Database is not ready.",
+      "details": {
+        "database": "unavailable"
+      }
+    },
+    "meta": {
+      "request_id": "9ac04bda-bf34-4d10-b51e-5c19d33242e7",
+      "document_revision": null
+    }
+  },
+  "desktop": "1440x1000",
+  "mobile": "390x844",
+  "horizontal_overflow": false,
+  "connection_check": "passed",
+  "error_and_retry": "passed",
+  "unhandled_browser_errors": [],
+  "chromium": "158.0.8127.38"
+}

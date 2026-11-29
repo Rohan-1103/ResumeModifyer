@@ -2,7 +2,13 @@
 
 AI-powered resume tailoring and ATS analysis, developed sequentially from the supplied PRD.
 
-Current stage: **U00 feasibility prototype implemented and verified.** Application development has not started; U01 requires separate approval.
+Current stage: **U01 application foundation implemented; native checks pass.** Docker/Compose runtime and hosted CI verification remain pending. U02 has not started.
+
+The application now has a Next.js/TypeScript frontend, a FastAPI backend, validated configuration, safe health/readiness endpoints, frozen dependency locks and CI/Compose definitions. Resume upload and tailoring remain assigned to later units.
+
+- [Run and verify the foundation](docs/DEVELOPMENT.md)
+- [U01 specification](specs/units/U01-application-foundation/spec.md)
+- [U01 verification report](specs/units/U01-application-foundation/test-report.md)
 
 The experiment evaluated 20 synthetic fixtures: 14 passed both export formats and visual review; 6 were excluded. All 80 tests passed. Python statement coverage is 84.94%, with 100% for the edit/protection guards. These results establish a limited feasibility boundary, not arbitrary-document support.
 
@@ -18,4 +24,4 @@ The experiment evaluated 20 synthetic fixtures: 14 passed both export formats an
 - [U00 acceptance gates](specs/units/U00-document-feasibility/acceptance.md)
 - [U00 status report](specs/units/U00-document-feasibility/test-report.md)
 
-U00 was approved on 2026-11-29. U01 and later units must not begin automatically. Scans, graphic-heavy pages, merged tables and bordered-table PDF reconstruction remain outside the demonstrated support boundary.
+U00 and U01 were authorized on 2026-11-29. Later units must not begin automatically. Scans, graphic-heavy pages, merged tables and bordered-table PDF reconstruction remain outside U00's demonstrated document support boundary. The U01 application does not invoke the experiment or claim these document features are available.
