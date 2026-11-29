@@ -1,0 +1,139 @@
+{
+  "assets": [],
+  "default_style_ref": "body",
+  "document_id": "00000000-0000-4000-8000-000000000002",
+  "evidence": [],
+  "extraction_confidence": 1.0,
+  "layout": {
+    "page_count_verified": false,
+    "pages": [
+      {
+        "columns": [
+          {
+            "bbox": {
+              "x0": 36.0,
+              "x1": 559.0,
+              "y0": 36.0,
+              "y1": 805.0
+            },
+            "column_id": "col_body"
+          }
+        ],
+        "height_pt": 841.89,
+        "margins_pt": {
+          "bottom": 36.0,
+          "left": 36.0,
+          "right": 36.0,
+          "top": 36.0
+        },
+        "orientation": "portrait",
+        "page_number": 1,
+        "page_size": "A4",
+        "rotation_degrees": 0,
+        "width_pt": 595.276
+      }
+    ]
+  },
+  "layout_status": "unassessed",
+  "protection": {
+    "additional_locked_section_ids": [],
+    "policy_version": "1.0"
+  },
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "block_id": "block_history",
+          "evidence_ids": [],
+          "runs": [],
+          "source_reference": {
+            "bbox": null,
+            "column_id": null,
+            "confidence": 1.0,
+            "node_path": [
+              0,
+              0
+            ],
+            "page": null,
+            "part": "word/document.xml"
+          },
+          "style_ref": "body",
+          "text": "Synthetic DOCX experience.",
+          "type": "paragraph"
+        }
+      ],
+      "categories": [],
+      "content_protected": true,
+      "evidence_ids": [],
+      "formatting_editable": true,
+      "original_heading": "Work History",
+      "section_id": "sec_history",
+      "section_type": "experience",
+      "source_reference": null,
+      "style_ref": null
+    },
+    {
+      "blocks": [],
+      "categories": [
+        {
+          "category_id": "cat_tools",
+          "evidence_ids": [],
+          "name": "Tools",
+          "skills": [
+            "Git"
+          ],
+          "source_reference": {
+            "bbox": null,
+            "column_id": null,
+            "confidence": 1.0,
+            "node_path": [
+              0,
+              1
+            ],
+            "page": null,
+            "part": "word/document.xml"
+          },
+          "style_ref": null
+        }
+      ],
+      "content_protected": false,
+      "evidence_ids": [],
+      "formatting_editable": true,
+      "original_heading": "Tools",
+      "section_id": "sec_tools",
+      "section_type": "technical_skills",
+      "source_reference": null,
+      "style_ref": null
+    }
+  ],
+  "source_format": "docx",
+  "source_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "styles": {
+    "body": {
+      "alignment": "left",
+      "color": "#000000",
+      "first_line_indent_pt": 0.0,
+      "font_family": "Arial",
+      "font_size_pt": 11.0,
+      "font_weight": 400,
+      "indent_left_pt": 0.0,
+      "italic": false,
+      "line_height_pt": null,
+      "space_after_pt": 0.0,
+      "space_before_pt": 0.0,
+      "underline": false
+    }
+  },
+  "warnings": [
+    {
+      "code": "LAYOUT_REVIEW_REQUIRED",
+      "target_id": null
+    },
+    {
+      "code": "DOCX_PAGE_COUNT_UNVERIFIED",
+      "target_id": null
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "assets": [
+    {
+      "asset_id": "asset_diagram",
+      "height_px": 60,
+      "mime_type": "image/png",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "width_px": 120
+    }
+  ],
+  "default_style_ref": "body",
+  "document_id": "00000000-0000-4000-8000-000000000001",
+  "evidence": [
+    {
+      "evidence_id": "ev_source",
+      "kind": "source",
+      "source_reference": {
+        "bbox": {
+          "x0": 36.0,
+          "x1": 570.0,
+          "y0": 50.0,
+          "y1": 100.0
+        },
+        "column_id": "col_main",
+        "confidence": 1.0,
+        "node_path": [],
+        "page": 1,
+        "part": null
+      }
+    }
+  ],
+  "extraction_confidence": 1.0,
+  "layout": {
+    "page_count_verified": true,
+    "pages": [
+      {
+        "columns": [
+          {
+            "bbox": {
+              "x0": 36.0,
+              "x1": 576.0,
+              "y0": 36.0,
+              "y1": 756.0
+            },
+            "column_id": "col_main"
+          }
+        ],
+        "height_pt": 792.0,
+        "margins_pt": {
+          "bottom": 36.0,
+          "left": 36.0,
+          "right": 36.0,
+          "top": 36.0
+        },
+        "orientation": "portrait",
+        "page_number": 1,
+        "page_size": "Letter",
+        "rotation_degrees": 0,
+        "width_pt": 612.0
+      }
+    ]
+  },
+  "layout_status": "unassessed",
+  "protection": {
+    "additional_locked_section_ids": [],
+    "policy_version": "1.0"
+  },
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "block_id": "block_summary",
+          "evidence_ids": [],
+          "runs": [],
+          "source_reference": {
+            "bbox": {
+              "x0": 36.0,
+              "x1": 570.0,
+              "y0": 50.0,
+              "y1": 100.0
+            },
+            "column_id": "col_main",
+            "confidence": 1.0,
+            "node_path": [],
+            "page": 1,
+            "part": null
+          },
+          "style_ref": "body",
+          "text": "Synthetic engineer.",
+          "type": "paragraph"
+        }
+      ],
+      "categories": [],
+      "content_protected": false,
+      "evidence_ids": [],
+      "formatting_editable": true,
+      "original_heading": "Professional Summary",
+      "section_id": "sec_summary",
+      "section_type": "professional_summary",
+      "source_reference": null,
+      "style_ref": null
+    },
+    {
+      "blocks": [],
+      "categories": [
+        {
+          "category_id": "cat_languages",
+          "evidence_ids": [],
+          "name": "Languages",
+          "skills": [
+            "Python",
+            "SQL"
+          ],
+          "source_reference": {
+            "bbox": {
+              "x0": 36.0,
+              "x1": 570.0,
+              "y0": 50.0,
+              "y1": 100.0
+            },
+            "column_id": "col_main",
+            "confidence": 1.0,
+            "node_path": [],
+            "page": 1,
+            "part": null
+          },
+          "style_ref": null
+        }
+      ],
+      "content_protected": false,
+      "evidence_ids": [],
+      "formatting_editable": true,
+      "original_heading": "Technical Skills",
+      "section_id": "sec_skills",
+      "section_type": "technical_skills",
+      "source_reference": null,
+      "style_ref": null
+    },
+    {
+      "blocks": [
+        {
+          "block_id": "block_experience",
+          "evidence_ids": [
+            "ev_source"
+          ],
+          "runs": [
+            {
+              "evidence_ids": [],
+              "link": null,
+              "run_id": "run_a",
+              "source_reference": null,
+              "style_ref": null,
+              "text": "Built synthetic tools. "
+            },
+            {
+              "evidence_ids": [],
+              "link": {
+                "target_id": null,
+                "url": "https://example.test/project"
+              },
+              "run_id": "run_b",
+              "source_reference": null,
+              "style_ref": "body",
+              "text": "See project"
+            }
+          ],
+          "source_reference": {
+            "bbox": {
+              "x0": 36.0,
+              "x1": 570.0,
+              "y0": 50.0,
+              "y1": 100.0
+            },
+            "column_id": "col_main",
+            "confidence": 1.0,
+            "node_path": [],
+            "page": 1,
+            "part": null
+          },
+          "style_ref": "body",
+          "text": "Built synthetic tools. See project",
+          "type": "paragraph"
+        }
+      ],
+      "categories": [],
+      "content_protected": true,
+      "evidence_ids": [],
+      "formatting_editable": true,
+      "original_heading": "Experience",
+      "section_id": "sec_experience",
+      "section_type": "experience",
+      "source_reference": null,
+      "style_ref": null
+    },
+    {
+      "blocks": [
+        {
+          "block_id": "table_outer",
+          "column_widths_pt": [
+            240.0,
+            240.0
+          ],
+          "evidence_ids": [],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "blocks": [
+                    {
+                      "block_id": "block_degree",
+                      "evidence_ids": [],
+                      "runs": [],
+                      "source_reference": {
+                        "bbox": {
+                          "x0": 36.0,
+                          "x1": 570.0,
+                          "y0": 50.0,
+                          "y1": 100.0
+                        },
+                        "column_id": "col_main",
+                        "confidence": 1.0,
+                        "node_path": [],
+                        "page": 1,
+                        "part": null
+                      },
+                      "style_ref": "body",
+                      "text": "Synthetic degree",
+                      "type": "paragraph"
+                    }
+                  ],
+                  "cell_id": "cell_outer_a",
+                  "column": 0,
+                  "column_span": 1,
+                  "evidence_ids": [],
+                  "row_span": 2,
+                  "source_reference": null,
+                  "style_ref": null
+                },
+                {
+                  "blocks": [
+                    {
+                      "block_id": "table_nested",
+                      "column_widths_pt": [
+                        200.0
+                      ],
+                      "evidence_ids": [],
+                      "rows": [
+                        {
+                          "cells": [
+                            {
+                              "blocks": [
+                                {
+                                  "block_id": "block_unicode",
+                                  "evidence_ids": [],
+                                  "runs": [],
+                                  "source_reference": {
+                                    "bbox": {
+                                      "x0": 36.0,
+                                      "x1": 570.0,
+                                      "y0": 50.0,
+                                      "y1": 100.0
+                                    },
+                                    "column_id": "col_main",
+                                    "confidence": 1.0,
+                                    "node_path": [],
+                                    "page": 1,
+                                    "part": null
+                                  },
+                                  "style_ref": "body",
+                                  "text": "Université — अभियांत्रिकी 🚀",
+                                  "type": "paragraph"
+                                }
+                              ],
+                              "cell_id": "cell_inner",
+                              "column": 0,
+                              "column_span": 1,
+                              "evidence_ids": [],
+                              "row_span": 1,
+                              "source_reference": null,
+                              "style_ref": null
+                            }
+                          ],
+                          "row_id": "row_inner"
+                        }
+                      ],
+                      "source_reference": null,
+                      "style_ref": null,
+                      "type": "table"
+                    }
+                  ],
+                  "cell_id": "cell_outer_b",
+                  "column": 1,
+                  "column_span": 1,
+                  "evidence_ids": [],
+                  "row_span": 1,
+                  "source_reference": null,
+                  "style_ref": null
+                }
+              ],
+              "row_id": "row_outer_a"
+            },
+            {
+              "cells": [
+                {
+                  "blocks": [
+                    {
+                      "block_id": "list_courses",
+                      "evidence_ids": [],
+                      "items": [
+                        {
+                          "blocks": [
+                            {
+                              "block_id": "block_course",
+                              "evidence_ids": [],
+                              "runs": [],
+                              "source_reference": {
+                                "bbox": {
+                                  "x0": 36.0,
+                                  "x1": 570.0,
+                                  "y0": 50.0,
+                                  "y1": 100.0
+                                },
+                                "column_id": "col_main",
+                                "confidence": 1.0,
+                                "node_path": [],
+                                "page": 1,
+                                "part": null
+                              },
+                              "style_ref": "body",
+                              "text": "Algorithms",
+                              "type": "paragraph"
+                            }
+                          ],
+                          "item_id": "item_course"
+                        }
+                      ],
+                      "ordered": true,
+                      "source_reference": null,
+                      "start": 1,
+                      "style_ref": null,
+                      "type": "list"
+                    }
+                  ],
+                  "cell_id": "cell_outer_c",
+                  "column": 1,
+                  "column_span": 1,
+                  "evidence_ids": [],
+                  "row_span": 1,
+                  "source_reference": null,
+                  "style_ref": null
+                }
+              ],
+              "row_id": "row_outer_b"
+            }
+          ],
+          "source_reference": null,
+          "style_ref": null,
+          "type": "table"
+        },
+        {
+          "block_id": "page_break_a",
+          "evidence_ids": [],
+          "source_reference": null,
+          "style_ref": null,
+          "type": "page_break"
+        },
+        {
+          "block_id": "section_break_a",
+          "break_kind": "next_page",
+          "evidence_ids": [],
+          "source_reference": null,
+          "style_ref": null,
+          "target_section_id": "sec_other",
+          "type": "section_break"
+        }
+      ],
+      "categories": [],
+      "content_protected": true,
+      "evidence_ids": [],
+      "formatting_editable": true,
+      "original_heading": "Education",
+      "section_id": "sec_education",
+      "section_type": "education",
+      "source_reference": null,
+      "style_ref": null
+    },
+    {
+      "blocks": [
+        {
+          "alt_text": "Synthetic diagram",
+          "asset_id": "asset_diagram",
+          "block_id": "block_image",
+          "evidence_ids": [],
+          "height_pt": 45.0,
+          "source_reference": {
+            "bbox": {
+              "x0": 36.0,
+              "x1": 570.0,
+              "y0": 50.0,
+              "y1": 100.0
+            },
+            "column_id": "col_main",
+            "confidence": 1.0,
+            "node_path": [],
+            "page": 1,
+            "part": null
+          },
+          "style_ref": null,
+          "type": "image",
+          "width_pt": 90.0
+        }
+      ],
+      "categories": [],
+      "content_protected": true,
+      "evidence_ids": [],
+      "formatting_editable": true,
+      "original_heading": "Additional",
+      "section_id": "sec_other",
+      "section_type": "additional",
+      "source_reference": null,
+      "style_ref": null
+    }
+  ],
+  "source_format": "pdf",
+  "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "styles": {
+    "body": {
+      "alignment": "left",
+      "color": "#000000",
+      "first_line_indent_pt": 0.0,
+      "font_family": "Calibri",
+      "font_size_pt": 10.0,
+      "font_weight": 400,
+      "indent_left_pt": 0.0,
+      "italic": false,
+      "line_height_pt": null,
+      "space_after_pt": 0.0,
+      "space_before_pt": 0.0,
+      "underline": false
+    },
+    "heading": {
+      "alignment": "left",
+      "color": "#000000",
+      "first_line_indent_pt": 0.0,
+      "font_family": "Calibri",
+      "font_size_pt": 12.0,
+      "font_weight": 700,
+      "indent_left_pt": 0.0,
+      "italic": false,
+      "line_height_pt": null,
+      "space_after_pt": 0.0,
+      "space_before_pt": 0.0,
+      "underline": false
+    }
+  },
+  "warnings": [
+    {
+      "code": "LAYOUT_REVIEW_REQUIRED",
+      "target_id": null
+    }
+  ]
+}

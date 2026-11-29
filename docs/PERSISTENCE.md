@@ -2,6 +2,8 @@
 
 U02 is the internal database foundation. U03 now provides [anonymous session APIs](SESSIONS.md) using those repositories; U04 supplies private upload APIs while approval APIs and AI remain unavailable. Read the [persistence contracts](../specs/units/U02-database-persistence/contracts.md) before using repositories.
 
+U05's [typed CDM initializer](CDM.md) validates a trusted producer's document and fills U04 pending original/working/hash values atomically once. It adds no migration/public write route and does not perform parsing. Future parsers must use this adapter rather than fabricate baseline dictionaries.
+
 Use PostgreSQL 17 and the locked Python environment. Configure server-only `DATABASE_URL` in the root `.env` (or environment); the frontend must never receive it. Native configuration accepts `postgresql://` and `postgresql+asyncpg://`; the ORM normalizes to asyncpg internally. Driver settings disable SQL echo, hide SQL parameters and bound connection establishment. The caller owns engine shutdown through `await database.close()`.
 
 From `backend/`, after PostgreSQL is running:

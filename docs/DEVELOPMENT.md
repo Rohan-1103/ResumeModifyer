@@ -1,6 +1,6 @@
 # Local development and foundation checks
 
-U01 provides the application scaffold; U02 adds PostgreSQL persistence; U03 adds anonymous sessions; U04 adds private uploads and replacement. CDM parsing, scoring, AI providers, document editing and frontend workspace integration remain assigned to later units. See [upload contracts and limits](UPLOADS.md), [session usage](SESSIONS.md) and the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md).
+U01 provides the scaffold; U02 adds PostgreSQL; U03 adds sessions; U04 adds private uploads; U05 adds the [shared validated document model](CDM.md). Actual PDF/DOCX parsing, scoring, AI, editing and frontend workspace integration remain assigned to later units. See [upload contracts](UPLOADS.md), [session usage](SESSIONS.md) and the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md).
 
 ## Prerequisites and configuration
 

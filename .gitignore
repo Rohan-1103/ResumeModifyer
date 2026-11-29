@@ -25,3 +25,4 @@ specs/units/U01-application-foundation/artifacts/
 specs/units/U02-database-persistence/artifacts/
 specs/units/U03-session-management/artifacts/
 specs/units/U04-file-upload/artifacts/
+specs/units/U05-canonical-document-model/artifacts/
