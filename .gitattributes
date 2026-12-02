@@ -1,0 +1,15 @@
+# Keep source/configuration consistent across Windows development and Linux CI.
+* text=auto eol=lf
+
+# Synthetic binary fixtures and visual evidence must remain byte-for-byte intact.
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+
+# Native Windows command files use their expected line endings.
+*.bat text eol=crlf
+*.cmd text eol=crlf

@@ -67,7 +67,7 @@ def block_content(block: Block, assets: dict[str, Any]) -> dict[str, Any]:
     return value
 
 
-def protected_digest(document: Document) -> str:
+def canonical_protected_content(document: Document) -> str:
     validated = load_document(document_data(document))
     assets = {a.asset_id: a.model_dump(mode="json") for a in validated.assets}
     extra = set(validated.protection.additional_locked_section_ids)
@@ -84,14 +84,17 @@ def protected_digest(document: Document) -> str:
         for s in validated.sections
         if s.content_protected or s.section_id in extra
     ]
-    raw = json.dumps(
+    return json.dumps(
         {"policy": "1.0", "sections": content},
         ensure_ascii=False,
         sort_keys=True,
         separators=(",", ":"),
         allow_nan=False,
     )
-    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def protected_digest(document: Document) -> str:
+    return hashlib.sha256(canonical_protected_content(document).encode("utf-8")).hexdigest()
 
 
 class OriginalDocument(FrozenModel):

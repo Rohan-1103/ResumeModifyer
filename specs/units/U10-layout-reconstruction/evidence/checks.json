@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Calcutta",
+  "backend": {
+    "ruff_check": "pass",
+    "ruff_format_check": "pass",
+    "python_files": 102,
+    "strict_mypy": "pass",
+    "app_files": 57,
+    "uv_sync_frozen_offline": "pass",
+    "installed_packages": 54
+  },
+  "frontend": {
+    "eslint": "pass",
+    "typecheck": "pass",
+    "webpack_build": "pass",
+    "client_secret_canary_scan": "pass",
+    "public_artifacts": 37
+  },
+  "browser": {
+    "playwright": "1.65.2",
+    "chrome": "158.0.8127.38",
+    "sandbox_enabled": true,
+    "real_fixture_rendering": "pass"
+  },
+  "compose_config": "pass",
+  "linux_container_runtime": "not verified; U08 Docker datastore limitation retained",
+  "hosted_ci": "not executed",
+  "workspace_postgres_shutdown": "clean",
+  "git_diff_check": "pass"
+}

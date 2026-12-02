@@ -1,8 +1,14 @@
 # Local development and foundation checks
 
-U01 provides the scaffold; U02 adds PostgreSQL; U03 adds sessions; U04 adds private uploads; U05 adds the [shared validated document model](CDM.md). Actual PDF/DOCX parsing, scoring, AI, editing and frontend workspace integration remain assigned to later units. See [upload contracts](UPLOADS.md), [session usage](SESSIONS.md) and the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md).
+U01 provides the scaffold; U02 adds PostgreSQL; U03 adds sessions; U04 adds uploads; U05 adds the [CDM](CDM.md); U06/U07 add [PDF](PDF-PARSING.md)/[DOCX](DOCX-PARSING.md) parsing; U08 adds [local OCR and its review boundary](OCR.md); U09 adds [read-only section identification](SECTIONS.md). U10 adds layout reconstruction as described below. Scoring, hosted AI, editing and frontend workflow integration remain later units. See [uploads](UPLOADS.md), [sessions](SESSIONS.md) and the [U00 feasibility boundary](../experiments/document_feasibility/feasibility_report.md).
+
+U10 adds the [editable layout adapter and offline Chromium measurement](RECONSTRUCTION.md). Before running the complete backend suite, provision the browser with `uv run --frozen playwright install chromium` (Linux: `playwright install --with-deps chromium`). On Windows, tests can use installed Chrome/Edge or explicit `TEST_RECONSTRUCTION_CHROMIUM`; missing browsers fail rather than skip. No public reconstruction/editor/export workflow is added by U10.
+
+U11 adds [read-only protected-content guards](PROTECTION.md) for proposed operation footprints and completed candidates, including owned server-mode validation. CI additionally enforces the PRD's 100% protected-validator coverage gate with `pytest tests/unit/test_protection.py tests/unit/test_protection_edges.py tests/persistence/test_owned_protection.py tests/integration/test_protection_pipeline.py --cov=app.protection --cov-fail-under=100`. Run it with the same disposable database, OCR/browser setup and frozen Python environment as the complete suite. Neither a passing guard nor a frontend editable flag authorizes a mutation; application/approval remains a later unit.
 
 ## Prerequisites and configuration
+
+The repository includes implementation through U11, lockfiles, synthetic test fixtures and curated unit evidence. Local `.env` files, credentials, virtual environments, dependencies, uploaded resumes/exports, downloaded OCR models and raw `artifacts/` directories are excluded from Git. Copy the committed environment examples and provision dependencies/models/browser as described below after cloning. `.gitattributes` keeps text files at LF and preserves binary fixtures unchanged.
 
 Use Python 3.12, uv 0.11.16 and Node 24.3.0 (the verified Node version is also in `frontend/.node-version`). Docker with the Compose plugin is required for the container route. The Python environment and frontend dependency tree are separate from the U00 environment.
 
@@ -72,7 +78,7 @@ docker compose down
 
 Compose starts PostgreSQL 17, the backend and the standalone frontend with health-based dependency ordering. Host ports bind only to loopback. The frontend receives only its public API URL; private backend configuration is never forwarded as a blanket environment file. Keep Compose username/password/database values URL-safe, or adjust the container database URL interpolation for encoded credentials. Preserve the named PostgreSQL volume; `down` does not delete it.
 
-**This host has no Docker CLI/engine.** The existing Ubuntu WSL entry cannot start because its backing disk is missing. Compose YAML and service/secret-boundary structure were checked locally, but no image build or container smoke result is claimed. The CI `compose` job performs config validation, image builds, health waits and real HTTP probes when run on a Docker-enabled runner. No system/WSL installation or repair was performed.
+U08 found Docker daemon **29.9.3** available; Compose configuration passes. The backend image build failed in Docker's libnetwork state store before dependency installation, and a host-network retry failed because containerd's metadata filesystem was read-only. Linux OCR/container runtime remains unverified. No Docker data deletion, service/VM restart, system installation or WSL repair was attempted. The existing CI compose job is configured for a healthy runner; no hosted execution is claimed.
 
 ## Automated checks
 
@@ -84,6 +90,8 @@ uv run --frozen ruff format --check .
 uv run --frozen mypy app
 uv run --frozen pytest tests/ --cov=app --cov-report=term-missing --cov-report=xml
 ```
+
+U08 real OCR tests additionally require explicit model provisioning: run `uv run --frozen python scripts/fetch_ocr_models.py`, then set `TEST_OCR_TESSDATA_PATH` to the absolute `resources/tessdata` directory. Both that variable and the disposable TEST_DATABASE_URL are mandatory for the complete backend suite; no OCR integration case silently skips when data is missing. See [OCR setup](OCR.md).
 
 Backend coverage measures application statements and branches, with an 80% combined minimum. U01 tests use synthetic configuration and mocked connectors plus a real refused loopback connection. U02 additionally requires `TEST_DATABASE_URL` for a disposable real PostgreSQL database; see [test setup and data-reset boundaries](PERSISTENCE.md). No personal or production database is queried. Starlette currently warns that its HTTPX TestClient path is deprecated; the existing locked HTTPX path passes the suite and can be migrated when that test-client interface is adopted.
 

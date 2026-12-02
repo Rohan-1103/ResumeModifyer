@@ -1,0 +1,13 @@
+# PDF parsing
+
+U06 adds an internal deterministic PDF-to-CDM producer. See the [parser contract](../specs/units/U06-pdf-parsing/contracts.md) for limits, statuses and supported layout boundaries.
+
+After authorizing and reading an immutable upload, call `await app.parsing.service.parse_pdf(content, resume_id, private_temp_root)` in the backend. Pass validated `ParseLimits` to mirror configured upload size/page limits. No database/provider configuration is required by the parser itself. The service uses a disposable memory-capped worker and removes temporary files on success, failure, timeout or cancellation. Never call the synchronous extraction internals on untrusted bytes in a web process.
+
+Inspect `result.status`, `result.reasons`, `result.pages` and `result.document`. A `parsed` result has a validated CDM but still requires later layout assessment; `needs_review` must not be automatically scored, initialized for modification or exported. Keep detailed result reasons when integrating future jobs. The legacy parser still returns `ocr_required` without a partial CDM for scanned/mixed inputs. U08's separate [OCR adapter](OCR.md) recovers only required pages into an unverified candidate. Enabled scan uploads are pending with OCR_REQUIRED; workflow integration remains deferred.
+
+Real output can be wrapped in `OriginalDocument` and passed to U05's `initialize_document` in an owned transaction after the caller has accepted its support/review state. This unit tests that boundary but does not automatically initialize uploads or add an HTTP endpoint.
+
+Text lines/runs, fonts/colors/weight/italic, source boxes/evidence, pages/columns, safe links, simple ruled tables and supported image metadata are retained. Sections remain unknown and protected until U09. Complex layouts, hidden text, encoding problems, unsupported images/tables and graphics receive explicit warnings; source bytes remain untouched. OCR execution belongs to U08, semantic section identification to U09 and reconstruction to U10. No AI calls occur.
+
+Use the existing backend setup (`uv sync --frozen`). pdfplumber is the one new direct dependency, required by the U06 specification; its locked dependencies remain backend-only. The full backend suite, with a disposable `TEST_DATABASE_URL` ending `_test`, automatically includes parser tests. Native worker tests require subprocess support and U04's memory-cap facility. Run `uv run --frozen pytest tests --cov=app --cov-report=term-missing`, Ruff and mypy as described in [development](DEVELOPMENT.md). The [test report](../specs/units/U06-pdf-parsing/test-report.md) contains actual validation evidence.

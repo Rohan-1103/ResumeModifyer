@@ -1,0 +1,10 @@
+{
+  "daemon_version": "29.9.3",
+  "compose_configuration": "passed",
+  "backend_image_build": "blocked",
+  "linux_ocr_smoke": "not_executed",
+  "first_failure": "libnetwork sandbox state store input/output error before uv sync execution",
+  "retry_failure": "containerd metadata database is on a read-only filesystem",
+  "host_repair_attempted": false,
+  "hosted_ci_executed": false
+}

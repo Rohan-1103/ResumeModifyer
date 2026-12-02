@@ -6,6 +6,11 @@ ENV TEMP_STORAGE_PATH=/app/storage/temp
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev
+ENV PLAYWRIGHT_BROWSERS_PATH=/opt/playwright
+RUN .venv/bin/playwright install --with-deps chromium && chmod -R a+rX /opt/playwright
+COPY ocr-models.json ./
+COPY scripts/fetch_ocr_models.py ./scripts/fetch_ocr_models.py
+RUN .venv/bin/python scripts/fetch_ocr_models.py
 COPY app ./app
 COPY alembic.ini ./alembic.ini
 COPY migrations ./migrations

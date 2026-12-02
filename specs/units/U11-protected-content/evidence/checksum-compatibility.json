@@ -1,0 +1,14 @@
+[
+  {
+    "fixture": "pdf",
+    "committed_u05_policy_1_hash": "b11f040b3abcb17cc2065ee8cfc26ecfad5aefa97be33284c937c716a6664b09",
+    "u11_hash": "b11f040b3abcb17cc2065ee8cfc26ecfad5aefa97be33284c937c716a6664b09",
+    "identical": true
+  },
+  {
+    "fixture": "docx",
+    "committed_u05_policy_1_hash": "21c6f05f06fea54f411b8e3921b2ca28ea8e8361e76d9caed9427b208215992f",
+    "u11_hash": "21c6f05f06fea54f411b8e3921b2ca28ea8e8361e76d9caed9427b208215992f",
+    "identical": true
+  }
+]

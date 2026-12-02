@@ -1,28 +1,56 @@
-.venv-u00/
+# Local environments and dependencies
+.venv/
+.venv-*/
+venv/
+node_modules/
+
+# Python and tool caches
 __pycache__/
+*.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage*
-experiments/document_feasibility/artifacts/
 .cache/
-.venv/
-backend/.venv/
+
+# Generated build and test output (retained evidence/ files stay versioned)
 backend/coverage.xml
+backend/coverage.json
 backend/test-results.xml
 backend/htmlcov/
-frontend/node_modules/
 frontend/.next/
+frontend/out/
 frontend/coverage/
 frontend/tsconfig.tsbuildinfo
 frontend/next-env.d.ts
+playwright-report/
+test-results/
+experiments/document_feasibility/artifacts/
+specs/units/*/artifacts/
+
+# Local configuration, credentials and agent state
 .env
 .env.*
 !.env.example
-!frontend/.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.aws/
+.ssh/
+.codex/
+.agents/
+
+# Private uploaded documents, generated exports and downloaded OCR models
 storage/
-specs/units/U01-application-foundation/artifacts/
-specs/units/U02-database-persistence/artifacts/
-specs/units/U03-session-management/artifacts/
-specs/units/U04-file-upload/artifacts/
-specs/units/U05-canonical-document-model/artifacts/
+backend/resources/tessdata/
+
+# Machine/editor files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

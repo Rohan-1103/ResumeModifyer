@@ -1,0 +1,160 @@
+{
+  "backend": {
+    "covered_lines": 3442,
+    "num_statements": 3552,
+    "percent_covered": 95.75551782682513,
+    "percent_covered_display": "96",
+    "missing_lines": 110,
+    "excluded_lines": 39,
+    "percent_statements_covered": 96.90315315315316,
+    "percent_statements_covered_display": "97",
+    "num_branches": 1160,
+    "num_partial_branches": 84,
+    "covered_branches": 1070,
+    "missing_branches": 90,
+    "percent_branches_covered": 92.24137931034483,
+    "percent_branches_covered_display": "92"
+  },
+  "tests": {
+    "backend": {
+      "cases": 603,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "categories": {
+        "integration": 58,
+        "persistence": 119,
+        "security": 5,
+        "unit": 421
+      }
+    },
+    "frontend": {
+      "cases": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "categories": {
+        "frontend": 23
+      }
+    },
+    "fidelity": {
+      "cases": 80,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "categories": {
+        "fidelity": 80
+      }
+    }
+  },
+  "reconstruction": {
+    "num_statements": 350,
+    "covered_lines": 335,
+    "num_branches": 128,
+    "covered_branches": 118,
+    "combined_percent": 94.76987447698745
+  },
+  "reconstruction_files": {
+    "app\\reconstruction\\__init__.py": {
+      "covered_lines": 0,
+      "num_statements": 0,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100.0,
+      "percent_branches_covered_display": "100"
+    },
+    "app\\reconstruction\\contracts.py": {
+      "covered_lines": 41,
+      "num_statements": 41,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100.0,
+      "percent_branches_covered_display": "100"
+    },
+    "app\\reconstruction\\fidelity.py": {
+      "covered_lines": 111,
+      "num_statements": 119,
+      "percent_covered": 90.9090909090909,
+      "percent_covered_display": "91",
+      "missing_lines": 8,
+      "excluded_lines": 0,
+      "percent_statements_covered": 93.27731092436974,
+      "percent_statements_covered_display": "93",
+      "num_branches": 46,
+      "num_partial_branches": 7,
+      "covered_branches": 39,
+      "missing_branches": 7,
+      "percent_branches_covered": 84.78260869565217,
+      "percent_branches_covered_display": "85"
+    },
+    "app\\reconstruction\\html.py": {
+      "covered_lines": 59,
+      "num_statements": 60,
+      "percent_covered": 97.77777777777777,
+      "percent_covered_display": "98",
+      "missing_lines": 1,
+      "excluded_lines": 0,
+      "percent_statements_covered": 98.33333333333333,
+      "percent_statements_covered_display": "98",
+      "num_branches": 30,
+      "num_partial_branches": 1,
+      "covered_branches": 29,
+      "missing_branches": 1,
+      "percent_branches_covered": 96.66666666666667,
+      "percent_branches_covered_display": "97"
+    },
+    "app\\reconstruction\\renderer.py": {
+      "covered_lines": 41,
+      "num_statements": 41,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 8,
+      "num_partial_branches": 0,
+      "covered_branches": 8,
+      "missing_branches": 0,
+      "percent_branches_covered": 100.0,
+      "percent_branches_covered_display": "100"
+    },
+    "app\\reconstruction\\service.py": {
+      "covered_lines": 83,
+      "num_statements": 89,
+      "percent_covered": 93.98496240601504,
+      "percent_covered_display": "94",
+      "missing_lines": 6,
+      "excluded_lines": 0,
+      "percent_statements_covered": 93.25842696629213,
+      "percent_statements_covered_display": "93",
+      "num_branches": 44,
+      "num_partial_branches": 2,
+      "covered_branches": 42,
+      "missing_branches": 2,
+      "percent_branches_covered": 95.45454545454545,
+      "percent_branches_covered_display": "95"
+    }
+  },
+  "visual": {
+    "fixtures": 11,
+    "page_pairs": 13,
+    "contact_sheets": 5
+  }
+}

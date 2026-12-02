@@ -1,0 +1,123 @@
+{
+  "backend": {
+    "covered_lines": 3744,
+    "num_statements": 3849,
+    "percent_covered": 96.28765792031098,
+    "percent_covered_display": "96",
+    "missing_lines": 105,
+    "excluded_lines": 39,
+    "percent_statements_covered": 97.27201870615744,
+    "percent_statements_covered_display": "97",
+    "num_branches": 1296,
+    "num_partial_branches": 82,
+    "covered_branches": 1210,
+    "missing_branches": 86,
+    "percent_branches_covered": 93.3641975308642,
+    "percent_branches_covered_display": "93"
+  },
+  "tests": {
+    "backend": {
+      "cases": 688,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "categories": {
+        "integration": 59,
+        "persistence": 135,
+        "security": 5,
+        "unit": 489
+      }
+    },
+    "frontend": {
+      "cases": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "categories": {
+        "frontend": 23
+      }
+    },
+    "fidelity": {
+      "cases": 80,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "categories": {
+        "fidelity": 80
+      }
+    }
+  },
+  "protection": {
+    "num_statements": 296,
+    "covered_lines": 296,
+    "num_branches": 136,
+    "covered_branches": 136,
+    "combined_percent": 100.0
+  },
+  "protection_files": {
+    "app\\protection\\__init__.py": {
+      "covered_lines": 0,
+      "num_statements": 0,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100.0,
+      "percent_branches_covered_display": "100"
+    },
+    "app\\protection\\contracts.py": {
+      "covered_lines": 49,
+      "num_statements": 49,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 6,
+      "num_partial_branches": 0,
+      "covered_branches": 6,
+      "missing_branches": 0,
+      "percent_branches_covered": 100.0,
+      "percent_branches_covered_display": "100"
+    },
+    "app\\protection\\persistence.py": {
+      "covered_lines": 41,
+      "num_statements": 41,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 14,
+      "num_partial_branches": 0,
+      "covered_branches": 14,
+      "missing_branches": 0,
+      "percent_branches_covered": 100.0,
+      "percent_branches_covered_display": "100"
+    },
+    "app\\protection\\service.py": {
+      "covered_lines": 206,
+      "num_statements": 206,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 116,
+      "num_partial_branches": 0,
+      "covered_branches": 116,
+      "missing_branches": 0,
+      "percent_branches_covered": 100.0,
+      "percent_branches_covered_display": "100"
+    }
+  }
+}

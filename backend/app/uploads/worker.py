@@ -5,6 +5,7 @@ import posixpath
 import re
 import stat
 import sys
+from io import BytesIO
 from pathlib import Path, PurePosixPath
 from typing import Any
 from urllib.parse import unquote
@@ -51,7 +52,7 @@ def pdf(path: Path, limits: dict[str, int]) -> dict[str, Any]:
             }:
                 return {"error": "ACTIVE_CONTENT"}
         if any(not page.get_text().strip() for page in document):
-            return {"error": "SCANNED_PDF"}
+            return {"error": "SCANNED_PDF", "pages": document.page_count}
         return {
             "pages": document.page_count,
             "declared_pages": None,
@@ -60,11 +61,15 @@ def pdf(path: Path, limits: dict[str, int]) -> dict[str, Any]:
 
 
 def docx(path: Path, limits: dict[str, int]) -> dict[str, Any]:
+    return inspect_docx_bytes(path.read_bytes(), limits)
+
+
+def inspect_docx_bytes(raw_content: bytes, limits: dict[str, int]) -> dict[str, Any]:
     from defusedxml import ElementTree
 
-    if not path.read_bytes().startswith(b"PK\x03\x04"):
+    if not raw_content.startswith(b"PK\x03\x04"):
         raise ValueError
-    with ZipFile(path) as archive:
+    with ZipFile(BytesIO(raw_content)) as archive:
         entries = archive.infolist()
         if not 1 <= len(entries) <= limits["entries"]:
             return {"error": "ARCHIVE_LIMIT"}

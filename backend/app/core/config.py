@@ -32,6 +32,15 @@ class Settings(BaseSettings):
     max_docx_compression_ratio: int = Field(default=100, gt=0, le=1000)
     document_inspection_timeout_seconds: float = Field(default=10, gt=0, le=30)
     resume_upload_timeout_seconds: float = Field(default=30, gt=0, le=120)
+    ocr_enabled: bool = True
+    ocr_language: Literal["eng"] = "eng"
+    ocr_tessdata_path: Path = Path("resources/tessdata")
+    ocr_dpi: int = Field(default=200, ge=72, le=300)
+    ocr_max_pixels: int = Field(default=8_000_000, ge=10_000, le=16_000_000)
+    ocr_max_dimension: int = Field(default=4096, ge=128, le=8192)
+    ocr_page_timeout_seconds: float = Field(default=15, gt=0, le=60)
+    ocr_min_mean_confidence: float = Field(default=0.85, ge=0, le=1)
+    ocr_min_word_confidence: float = Field(default=0.6, ge=0, le=1)
     session_inactivity_ttl_hours: int = Field(default=24, gt=0, le=720)
     session_absolute_ttl_hours: int = Field(default=72, gt=0, le=8760)
     session_cookie_name: str = Field(default="resume_session", pattern=r"^[A-Za-z0-9_-]{1,64}$")

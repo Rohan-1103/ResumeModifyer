@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Calcutta",
+  "fixtures": 11,
+  "page_pairs": 13,
+  "all_pages_inspected": true,
+  "decision": "pass within the U00 measured PDF fixture boundary",
+  "findings": "No missing text, broken glyphs, clipping, text overlap, changed columns or unintended page growth observed. DOCX flow is excluded from this visual-equivalence decision.",
+  "contact_sheets": [
+    {
+      "file": "visual-1.png",
+      "sha256": "286ffe6e2af9313638f138122fa690700926f6b1222e5230df029fbd8b5fac57"
+    },
+    {
+      "file": "visual-2.png",
+      "sha256": "fb9683a71e97dff6d7de9b64efb84f37124773bc0a27a8fd1b09618a43669082"
+    },
+    {
+      "file": "visual-3.png",
+      "sha256": "5840d8e423ff25fb7298bcaa9c0965d4b6c17cc5f9faade3827367bc98459b38"
+    },
+    {
+      "file": "visual-4.png",
+      "sha256": "e8c754ad4b5f42b16774908e18b095263012d7bde869c77418c89ac28f929551"
+    },
+    {
+      "file": "visual-5.png",
+      "sha256": "7fef03f9d6cbe27ecd772493c0009b52f06157440d2464944872234015606fc6"
+    }
+  ]
+}

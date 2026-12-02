@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Calcutta",
+  "backend": {
+    "ruff_check": "pass",
+    "ruff_format_check": "pass",
+    "formatted_python_files": 91,
+    "strict_mypy": "pass",
+    "mypy_app_files": 51,
+    "uv_sync_frozen_offline": "pass",
+    "installed_packages_checked": 53
+  },
+  "frontend": {
+    "eslint": "pass",
+    "typecheck": "pass",
+    "webpack_production_build": "pass",
+    "client_secret_canary_scan": "pass",
+    "public_artifacts_inspected": 37,
+    "configuration": "Documented localhost public API URL and public synthetic private test canaries"
+  },
+  "git_diff_check": "pass",
+  "workspace_postgres_shutdown": "clean",
+  "docker": "Not rerun; U08 host datastore limitation retained",
+  "hosted_ci": "not executed"
+}

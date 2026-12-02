@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Calcutta",
+  "backend": {
+    "ruff_check": "pass",
+    "ruff_format_check": "pass",
+    "python_files": 111,
+    "strict_mypy": "pass",
+    "app_files": 61,
+    "uv_sync_frozen_offline": "pass",
+    "installed_packages": 54
+  },
+  "protection_component_gate": {
+    "passed_cases": 85,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 38.18,
+    "required_coverage_percent": 100,
+    "actual_statement_percent": 100,
+    "actual_branch_percent": 100
+  },
+  "frontend": {
+    "eslint": "pass",
+    "typecheck": "pass",
+    "webpack_build": "pass",
+    "client_secret_canary_scan": "pass",
+    "public_artifacts": 37
+  },
+  "compatibility": {
+    "committed_u05_policy_1_hashes": "identical for PDF and DOCX fixtures"
+  },
+  "native_browser": {
+    "playwright": "1.65.2",
+    "chrome": "158.0.8127.38",
+    "sandbox_enabled": true,
+    "temporary_storage": "explicit ignored workspace TEMP/TMP"
+  },
+  "ci_yaml": "parsed; U11 --cov-fail-under=100 gate present",
+  "hosted_ci": "not executed",
+  "linux_container_runtime": "not verified; inherited Docker datastore limitation retained",
+  "workspace_postgres_shutdown": "clean",
+  "git_diff_check": "pass"
+}

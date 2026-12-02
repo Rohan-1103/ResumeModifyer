@@ -1,0 +1,11 @@
+# Native DOCX parsing
+
+U07 provides `await app.parsing.service.parse_docx(content, resume_id, private_temporary_root, DOCXLimits())`. First authorize the immutable upload and read its bytes through trusted storage. Pass limits matching configured upload/archive limits. The service reuses U06's disposable worker, memory/time/output bounds, secret-free environment and cleanup. Never call synchronous extraction on untrusted data in the web/event-loop process.
+
+Inspect `result.status`, `reasons`, `document`, `native_sections` and `numbering`. The validated CDM contains protected active source text, styles, runs, links, nested tables/lists, boundaries and part/node provenance. Hidden/deleted text is excluded; inserted text is retained. Unsafe content is rejected before python-docx loads the package. External relationships are never fetched and fields are never executed.
+
+DOCX is unpaginated: `layout.pages` contains native section paper-layout blueprints, not verified rendered pages. Header/footer variant/inheritance bindings and numbering format/marker sidecars must accompany the CDM in future parsing-result persistence. Retain the original immutable package for patching. Inspect warnings rather than treating schema validity as export support. No template substitution or arbitrary Word layout fidelity is promised.
+
+U07 adds no public parse endpoint or automatic baseline initialization. Pending upload behavior is unchanged. A trusted future workflow can pass an accepted result's `OriginalDocument` to U05's initializer after checking ownership, source and review status. OCR, semantic section classification, reconstruction, editing and export remain subsequent units.
+
+python-docx 1.2.0 and its lxml dependency are backend-only and locked. Install through `uv sync --frozen`. Run the full backend suite against a disposable PostgreSQL database ending `_test` plus Ruff and mypy as described in [development](DEVELOPMENT.md). The [U07 contract](../specs/units/U07-docx-parsing/contracts.md) details supported structures, exact source-path conventions, limits and unsupported cases; the [test report](../specs/units/U07-docx-parsing/test-report.md) records actual acceptance evidence.

@@ -381,6 +381,8 @@ async def test_download_integrity_failure_is_safe(uploader, upload_app, make_pdf
 async def test_inspector_rejections_compensate_bytes(
     uploader, upload_app, make_pdf, options, status
 ):
+    if options.get("blank"):
+        upload_app.state.settings.ocr_enabled = False
     result = await send(uploader, make_pdf(**options))
     assert result.status_code == status
     assert not blobs(upload_app)
@@ -414,6 +416,20 @@ async def test_slow_upload_is_bounded(uploader, upload_app):
 
     result = await send(uploader, slow())
     assert result.status_code == 504 and not blobs(upload_app)
+
+
+async def test_U08_scan_is_pending_and_not_a_verified_baseline(
+    uploader, upload_app, database, scanned_pdf
+):
+    result = await send(uploader, scanned_pdf())
+    assert result.status_code == 201
+    resume = result.json()["data"]["resume"]
+    assert resume["parse_status"] == "pending"
+    assert "OCR_REQUIRED" in resume["upload"]["warnings"]
+    assert resume["upload"]["pages"] == 1
+    async with database.transaction() as tx:
+        record = await tx.get(Resume, UUID(resume["id"]))
+        assert record.original_cdm is record.working_cdm is record.protected_hash is None
 
 
 async def test_selected_JD_must_belong_to_session(uploader, database):

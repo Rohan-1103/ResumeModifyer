@@ -36,7 +36,16 @@ class LocalStorage:
         await asyncio.to_thread(self.root.mkdir, mode=0o700, parents=True, exist_ok=True)
         await asyncio.to_thread(path.parent.mkdir, mode=0o700, parents=True, exist_ok=True)
         flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL | getattr(os, "O_BINARY", 0)
-        descriptor = await asyncio.to_thread(os.open, path, flags, 0o600)
+        opening = asyncio.create_task(asyncio.to_thread(os.open, path, flags, 0o600))
+        try:
+            descriptor = await asyncio.shield(opening)
+        except asyncio.CancelledError:
+            # The thread can create a file after cancellation reaches this coroutine.
+            # Acquire and close its descriptor before removing the incomplete upload.
+            descriptor = await opening
+            os.close(descriptor)
+            await asyncio.to_thread(path.unlink, missing_ok=True)
+            raise
         try:
             with os.fdopen(descriptor, "wb") as target:
                 size = 0

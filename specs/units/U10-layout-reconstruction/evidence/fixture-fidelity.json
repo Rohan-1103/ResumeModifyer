@@ -1,0 +1,262 @@
+{
+  "multi_pdf_01": {
+    "passed": true,
+    "document_digest": "bfe121604ac28b21cb19f503fee09e02f73f9e14676c8b1491e1af8561717f1c",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 4.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.731084951795445,
+        "raster_changed_fraction": 0.017632587476795945
+      },
+      {
+        "page_number": 2,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 0.8763009241701432,
+        "raster_changed_fraction": 0.005684245194514861
+      }
+    ],
+    "visual_review_required": true
+  },
+  "multi_pdf_02": {
+    "passed": true,
+    "document_digest": "ca6d95a46edb7401dd85fae9c685564abbe3813726581c310b7853a84a3fe0fd",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 4.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.731084951795445,
+        "raster_changed_fraction": 0.017632587476795945
+      },
+      {
+        "page_number": 2,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 1.1635651410207788,
+        "raster_changed_fraction": 0.007612427393760355
+      }
+    ],
+    "visual_review_required": true
+  },
+  "single_01": {
+    "passed": true,
+    "document_digest": "ee49a9d4c23f466830f95261b91c9bec6c0b3dbe44cd83432e49348923befd1f",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 3.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.731084951795445,
+        "raster_changed_fraction": 0.017632587476795945
+      }
+    ],
+    "visual_review_required": true
+  },
+  "single_02": {
+    "passed": true,
+    "document_digest": "9d19f168d06ea482a771803b73e4cbfee8902130ac38328e74701a6deb8a8b7b",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 3.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.925789935926865,
+        "raster_changed_fraction": 0.018477414718856663
+      }
+    ],
+    "visual_review_required": true
+  },
+  "single_03": {
+    "passed": true,
+    "document_digest": "8cb4a88f7d73d3754075b860801a3fdc0fc674617b24d7ec1bafb60b8cc66deb",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 3.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.684675342821214,
+        "raster_changed_fraction": 0.01727329886824088
+      }
+    ],
+    "visual_review_required": true
+  },
+  "single_04": {
+    "passed": true,
+    "document_digest": "3683976e8cf96f095ef9471a59c027830795fa2f23326aa106b4eb69098b10ef",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 3.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 4.330211181859918,
+        "raster_changed_fraction": 0.02965278748078804
+      }
+    ],
+    "visual_review_required": true
+  },
+  "sidebar_01": {
+    "passed": true,
+    "document_digest": "b768c2cb3d2922d9e5277b2fbe69bf9e5409e66694f9e06d00413fbbd47beea9",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 4.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.027474101279467,
+        "raster_changed_fraction": 0.012797161619992415
+      }
+    ],
+    "visual_review_required": true
+  },
+  "sidebar_02": {
+    "passed": true,
+    "document_digest": "761404d2f76321787f96a039ac3a11329c6ecf1bd4723bbff767423ac160f3a1",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 4.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.040446915108086,
+        "raster_changed_fraction": 0.01284606479171241
+      }
+    ],
+    "visual_review_required": true
+  },
+  "two_column_01": {
+    "passed": true,
+    "document_digest": "7f89f1a7d060f7a43fb2488e66399f07515e0c831f580871e5b694f9b9aa1abf",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 4.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.0282191261302622,
+        "raster_changed_fraction": 0.012799656679774047
+      }
+    ],
+    "visual_review_required": true
+  },
+  "two_column_02": {
+    "passed": true,
+    "document_digest": "059a6cf4b943f69aae18f2c478e758441f528e0a7e0e982d99bde60ff91ffaa8",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 4.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.026667198946087,
+        "raster_changed_fraction": 0.012790674464560172
+      }
+    ],
+    "visual_review_required": true
+  },
+  "two_column_03": {
+    "passed": true,
+    "document_digest": "7e992b00a42742601d0a6d7383642c494a1490f4badb4adddc8ca56fdacc34e7",
+    "reasons": [],
+    "logical_text_equal": true,
+    "page_count_equal": true,
+    "max_displacement_pt": 1.534921646118164,
+    "max_font_delta_pt": 0.005000114440917969,
+    "tolerance_pt": 4.0,
+    "pages": [
+      {
+        "page_number": 1,
+        "width_error_pt": 0.0400390625,
+        "height_error_pt": 0.08001708984375,
+        "source_drawings": 0,
+        "output_drawings": 0,
+        "raster_mean_difference": 2.1687813130002596,
+        "raster_changed_fraction": 0.013856064991317193
+      }
+    ],
+    "visual_review_required": true
+  }
+}

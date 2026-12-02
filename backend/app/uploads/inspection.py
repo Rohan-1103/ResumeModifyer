@@ -17,7 +17,7 @@ class Inspection(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
     pages: int | None = Field(ge=1, le=100)
     declared_pages: int | None = Field(ge=1, le=100)
-    warnings: list[Literal["LAYOUT_REVIEW_REQUIRED", "DOCX_PAGE_COUNT_UNVERIFIED"]]
+    warnings: list[Literal["LAYOUT_REVIEW_REQUIRED", "DOCX_PAGE_COUNT_UNVERIFIED", "OCR_REQUIRED"]]
 
 
 async def inspect_document(content: bytes, kind: str, settings: Settings) -> Inspection:
@@ -69,10 +69,16 @@ async def inspect_document(content: bytes, kind: str, settings: Settings) -> Ins
                 503, "INSPECTION_UNAVAILABLE", "Secure document inspection is unavailable."
             )
         if error == "SCANNED_PDF":
+            if settings.ocr_enabled:
+                return Inspection(
+                    pages=result["pages"],
+                    declared_pages=None,
+                    warnings=["LAYOUT_REVIEW_REQUIRED", "OCR_REQUIRED"],
+                )
             raise UploadError(
                 415,
                 "UNSUPPORTED_FILE_TYPE",
-                "Scanned/image-only PDFs are not supported. Upload a text PDF or DOCX.",
+                "OCR is disabled. Enable OCR or upload a text PDF or DOCX.",
             )
         if error in {"ACTIVE_CONTENT", "EXTERNAL_RESOURCE", "UNSAFE_ARCHIVE", "ARCHIVE_LIMIT"}:
             raise invalid("Document contains unsafe active content or exceeds safe archive limits.")

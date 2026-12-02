@@ -1,4 +1,6 @@
 import asyncio
+import os
+import threading
 from pathlib import Path
 from uuid import uuid4
 
@@ -10,6 +12,43 @@ from app.uploads.inspection import inspect_document
 from app.uploads.service import filename
 from app.uploads.storage import LocalStorage
 from app.uploads.worker import docx, pdf
+
+
+@pytest.mark.asyncio
+async def test_cancellation_during_file_open_closes_and_removes_blob(tmp_path, monkeypatch):
+    storage = LocalStorage(tmp_path / "private", 100)
+    key = f"{uuid4().hex}/{uuid4().hex}.pdf"
+    path = storage.path(key)
+    started, release = threading.Event(), threading.Event()
+    descriptors = []
+    original_open = os.open
+
+    def delayed_open(name, flags, mode=0o777, **kwargs):
+        if Path(name) == path:
+            started.set()
+            assert release.wait(5)
+        descriptor = original_open(name, flags, mode, **kwargs)
+        descriptors.append(descriptor)
+        return descriptor
+
+    async def content():
+        yield b"synthetic"
+
+    monkeypatch.setattr(os, "open", delayed_open)
+    task = asyncio.create_task(storage.save(key, content()))
+    try:
+        assert await asyncio.to_thread(started.wait, 5)
+        task.cancel()
+        await asyncio.sleep(0)
+        assert not task.done()
+    finally:
+        release.set()
+    with pytest.raises(asyncio.CancelledError):
+        await task
+    assert not path.exists() and len(descriptors) == 1
+    with pytest.raises(OSError):
+        os.fstat(descriptors[0])
+
 
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 R = "http://schemas.openxmlformats.org/package/2006/relationships"
