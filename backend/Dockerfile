@@ -7,7 +7,12 @@ WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev
 ENV PLAYWRIGHT_BROWSERS_PATH=/opt/playwright
-RUN .venv/bin/playwright install --with-deps chromium && chmod -R a+rX /opt/playwright
+# Playwright's bundled Node needs libatomic before its dependency installer can start.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libatomic1 \
+    && .venv/bin/playwright install --with-deps chromium \
+    && chmod -R a+rX /opt/playwright \
+    && rm -rf /var/lib/apt/lists/*
 COPY ocr-models.json ./
 COPY scripts/fetch_ocr_models.py ./scripts/fetch_ocr_models.py
 RUN .venv/bin/python scripts/fetch_ocr_models.py
