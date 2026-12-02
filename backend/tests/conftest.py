@@ -272,7 +272,7 @@ def reconstruction_browser():
             if Path(candidate).is_file():
                 return candidate
         pytest.fail("Install Chromium or configure TEST_RECONSTRUCTION_CHROMIUM")
-    return None  # Linux CI uses the explicitly provisioned Playwright Chromium.
+    return None  # Unconfigured Linux uses managed Chromium; CI explicitly selects installed Chrome.
 
 
 @pytest.fixture
