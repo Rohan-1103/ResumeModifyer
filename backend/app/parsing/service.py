@@ -70,6 +70,9 @@ async def _parse[ResultT: (PDFParseResult, DOCXParseResult, OCRResult)](
                 if key.upper() in {"SYSTEMROOT", "WINDIR", "TEMP", "TMP", "LANG"}
             }
             env.update(PATH=os.defpath, PYTHONIOENCODING="utf-8", OMP_THREAD_LIMIT="1")
+            creationflags = 0
+            if sys.platform == "win32":
+                creationflags = subprocess.CREATE_NO_WINDOW
             try:
                 async with asyncio.timeout(limits.timeout_seconds):
                     launch = asyncio.create_task(
@@ -85,9 +88,7 @@ async def _parse[ResultT: (PDFParseResult, DOCXParseResult, OCRResult)](
                             env=env,
                             stdout=asyncio.subprocess.PIPE,
                             stderr=asyncio.subprocess.DEVNULL,
-                            creationflags=subprocess.CREATE_NO_WINDOW
-                            if sys.platform == "win32"
-                            else 0,
+                            creationflags=creationflags,
                         )
                     )
                     try:

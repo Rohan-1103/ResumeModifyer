@@ -88,6 +88,8 @@ Backend, from `backend/`:
 uv run --frozen ruff check .
 uv run --frozen ruff format --check .
 uv run --frozen mypy app
+uv run --frozen mypy --platform linux app
+uv run --frozen mypy --platform win32 app
 uv run --frozen pytest tests/ --cov=app --cov-report=term-missing --cov-report=xml
 ```
 

@@ -40,6 +40,7 @@ jobs:
       - run: uv run --frozen ruff check .
       - run: uv run --frozen ruff format --check .
       - run: uv run --frozen mypy app
+      - run: uv run --frozen mypy --platform win32 app
       - run: uv run --frozen pytest tests/ --cov=app --cov-report=term-missing --cov-report=xml --junitxml=test-results.xml
       - name: Enforce protected-validator coverage
         run: uv run --frozen pytest tests/unit/test_protection.py tests/unit/test_protection_edges.py tests/persistence/test_owned_protection.py tests/integration/test_protection_pipeline.py --cov=app.protection --cov-fail-under=100 --cov-report=term-missing

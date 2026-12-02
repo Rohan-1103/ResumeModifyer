@@ -42,6 +42,9 @@ async def inspect_document(content: bytes, kind: str, settings: Settings) -> Ins
         }
         env["PATH"] = os.defpath
         env["PYTHONIOENCODING"] = "utf-8"
+        creationflags = 0
+        if sys.platform == "win32":
+            creationflags = subprocess.CREATE_NO_WINDOW
         async with asyncio.timeout(settings.document_inspection_timeout_seconds):
             process = await asyncio.create_subprocess_exec(
                 sys.executable,
@@ -55,7 +58,7 @@ async def inspect_document(content: bytes, kind: str, settings: Settings) -> Ins
                 stdout=asyncio.subprocess.PIPE,
                 stderr=asyncio.subprocess.DEVNULL,
                 limit=8192,
-                creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0,
+                creationflags=creationflags,
             )
             assert process.stdout is not None
             raw = await process.stdout.readline()
